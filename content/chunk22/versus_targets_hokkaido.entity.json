@@ -14,6 +14,11 @@
       "name": "GhostModeCreator routine v1",
       "parent": "eaa9e9ae2ebea3f1",
       "text": "{\"mode\":\"ping-pong\",\"returns\":[\"ee3288314a883136\"]}"
+    },
+    {
+      "name": "GhostModeCreator bodyguard enforcers v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"off\":true}"
     }
   ],
   "entities": {

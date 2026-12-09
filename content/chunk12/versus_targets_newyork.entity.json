@@ -8,7 +8,7 @@
     {
       "name": "GhostModeCreator bodyguard enforcers v1",
       "parent": "fffffffffffffffe",
-      "text": "{\"group\":\"e9666c6c60f8bb2c\",\"professions\":{\"prof_agent47\":\"ee76f02499225cd2\",\"prof_global_unique\":\"ec83062379cc3a5a\",\"prof_greedy\":\"e4a0a1ec79ff8d17\",\"prof_greedy_civilian\":\"e60bc6615f28d760\",\"prof_greedy_civilian_customer\":\"e3955ae8482cf1ad\",\"prof_greedy_civilian_vip\":\"e6d3c1521f0c90dd\",\"prof_greedy_guard\":\"e051d2ee94a33b89\",\"prof_greedy_guard_highsecurity\":\"ec3fdb73413282bf\",\"prof_greedy_guard_lowsecurity\":\"efdb14ed2a7d3ef4\",\"prof_greedy_guard_swat\":\"e7d64363099a06bf\",\"prof_greedy_guard_tier1\":\"e1edd920440cc534\",\"prof_greedy_guard_tier2\":\"ec2700bc8dbee3d5\",\"prof_greedy_unique\":\"eb33b8060e4cab89\",\"prof_greedy_unique_architect\":\"ee4c4bcf337972ac\",\"prof_greedy_unique_assistant\":\"e69e22e2b0d04095\",\"prof_greedy_unique_ceo\":\"e37c333386b49733\",\"prof_greedy_unique_fabian\":\"eb8442434916b5c6\",\"prof_greedy_unique_firedbanker\":\"ebcdff2a97cd8f25\",\"prof_greedy_unique_itgoth\":\"e57e365cba53bf2f\",\"prof_greedy_unique_jobapplicant\":\"ecbe6784c98f53e7\",\"prof_greedy_unique_pulpfictionfemale\":\"e077d555f528e7a0\",\"prof_greedy_unique_pulpfictionmale\":\"e18979434a2a246e\",\"prof_greedy_unique_retiredguard\":\"e54e7046ca0cdc9f\",\"prof_greedy_worker\":\"e7ae0e615a07a1f1\",\"prof_greedy_worker_accountmanager\":\"e9046732a310c620\",\"prof_greedy_worker_investmentbanker\":\"e93741dfa22a3eee\",\"prof_greedy_worker_it\":\"e5af63f9e54e7e19\",\"prof_greedy_worker_maintenance\":\"e600a8c7f30516f5\",\"prof_greedy_worker_teller\":\"ef8868f7577a209f\",\"prof_greedy_worker_tier1\":\"e152191c1e7d6392\",\"prof_greedy_worker_tier2\":\"eb8d309183af553c\",\"prof_greedy_worker_tier3\":\"eaaeac82c2d8c339\",\"prof_hokkaido_civilian_patient\":\"ee7c1a31541d709d\",\"prof_knight\":\"ea9e24572a7a6d65\",\"prof_lucasgrey\":\"eb442fef561e5209\",\"prof_opulent_unique_pirate\":\"e3380a150708d6d8\",\"prof_paris_unique_santa\":\"e2fa52b3b5d0e991\",\"prof_sniper\":\"e947fb301ad064fd\",\"prof_stone\":\"e7d3080f998b06c7\"}}"
+      "text": "{\"off\":true}"
     },
     {
       "name": "GhostModeCreator bodyguards v1",
@@ -150,50 +150,6 @@
         "m_OutfitRepositoryID": {
           "type": "ZGuid",
           "value": "d814a076-f97e-41b2-9dd6-670aefed867c"
-        },
-        "m_aEnforcedOutfits": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "ee76f02499225cd2",
-            "ec83062379cc3a5a",
-            "e4a0a1ec79ff8d17",
-            "e60bc6615f28d760",
-            "e3955ae8482cf1ad",
-            "e6d3c1521f0c90dd",
-            "e051d2ee94a33b89",
-            "ec3fdb73413282bf",
-            "efdb14ed2a7d3ef4",
-            "e7d64363099a06bf",
-            "e1edd920440cc534",
-            "ec2700bc8dbee3d5",
-            "eb33b8060e4cab89",
-            "ee4c4bcf337972ac",
-            "e69e22e2b0d04095",
-            "e37c333386b49733",
-            "eb8442434916b5c6",
-            "ebcdff2a97cd8f25",
-            "e57e365cba53bf2f",
-            "ecbe6784c98f53e7",
-            "e077d555f528e7a0",
-            "e18979434a2a246e",
-            "e54e7046ca0cdc9f",
-            "e7ae0e615a07a1f1",
-            "e9046732a310c620",
-            "e93741dfa22a3eee",
-            "e5af63f9e54e7e19",
-            "e600a8c7f30516f5",
-            "ef8868f7577a209f",
-            "e152191c1e7d6392",
-            "eb8d309183af553c",
-            "eaaeac82c2d8c339",
-            "ee7c1a31541d709d",
-            "ea9e24572a7a6d65",
-            "eb442fef561e5209",
-            "e3380a150708d6d8",
-            "e2fa52b3b5d0e991",
-            "e947fb301ad064fd",
-            "e7d3080f998b06c7"
-          ]
         },
         "m_bStartEnabled": {
           "type": "bool",
@@ -352,50 +308,6 @@
         "m_OutfitRepositoryID": {
           "type": "ZGuid",
           "value": "d814a076-f97e-41b2-9dd6-670aefed867c"
-        },
-        "m_aEnforcedOutfits": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "ee76f02499225cd2",
-            "ec83062379cc3a5a",
-            "e4a0a1ec79ff8d17",
-            "e60bc6615f28d760",
-            "e3955ae8482cf1ad",
-            "e6d3c1521f0c90dd",
-            "e051d2ee94a33b89",
-            "ec3fdb73413282bf",
-            "efdb14ed2a7d3ef4",
-            "e7d64363099a06bf",
-            "e1edd920440cc534",
-            "ec2700bc8dbee3d5",
-            "eb33b8060e4cab89",
-            "ee4c4bcf337972ac",
-            "e69e22e2b0d04095",
-            "e37c333386b49733",
-            "eb8442434916b5c6",
-            "ebcdff2a97cd8f25",
-            "e57e365cba53bf2f",
-            "ecbe6784c98f53e7",
-            "e077d555f528e7a0",
-            "e18979434a2a246e",
-            "e54e7046ca0cdc9f",
-            "e7ae0e615a07a1f1",
-            "e9046732a310c620",
-            "e93741dfa22a3eee",
-            "e5af63f9e54e7e19",
-            "e600a8c7f30516f5",
-            "ef8868f7577a209f",
-            "e152191c1e7d6392",
-            "eb8d309183af553c",
-            "eaaeac82c2d8c339",
-            "ee7c1a31541d709d",
-            "ea9e24572a7a6d65",
-            "eb442fef561e5209",
-            "e3380a150708d6d8",
-            "e2fa52b3b5d0e991",
-            "e947fb301ad064fd",
-            "e7d3080f998b06c7"
-          ]
         },
         "m_bStartEnabled": {
           "type": "bool",
@@ -682,12 +594,6 @@
         }
       }
     },
-    "e051d2ee94a33b89": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_guard.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_guard.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_guard",
-      "parent": "e9666c6c60f8bb2c"
-    },
     "e05235015026a863": {
       "blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entityblueprint",
       "factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entitytype",
@@ -895,12 +801,6 @@
           "value": "e55fcd55bee6e310"
         }
       }
-    },
-    "e077d555f528e7a0": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_unique_pulpfictionfemale.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_unique_pulpfictionfemale.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_unique_pulpfictionfemale",
-      "parent": "e9666c6c60f8bb2c"
     },
     "e07bc90d4a9192be": {
       "blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
@@ -2106,12 +2006,6 @@
         }
       }
     },
-    "e152191c1e7d6392": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_worker_tier1.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_worker_tier1.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_worker_tier1",
-      "parent": "e9666c6c60f8bb2c"
-    },
     "e154c7ca5628ef00": {
       "blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_rail_lean.entitytemplate].pc_entityblueprint",
       "events": {
@@ -2281,12 +2175,6 @@
           }
         }
       }
-    },
-    "e18979434a2a246e": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_unique_pulpfictionmale.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_unique_pulpfictionmale.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_unique_pulpfictionmale",
-      "parent": "e9666c6c60f8bb2c"
     },
     "e195c2df280c7938": {
       "blueprint": "[modules:/zactorpickereffectdrama.class].pc_entityblueprint",
@@ -2613,12 +2501,6 @@
           }
         }
       }
-    },
-    "e1edd920440cc534": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_guard_tier1.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_guard_tier1.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_guard_tier1",
-      "parent": "e9666c6c60f8bb2c"
     },
     "e1f7bde38f8d38be": {
       "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
@@ -4102,12 +3984,6 @@
         }
       }
     },
-    "e2fa52b3b5d0e991": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_paris_unique_santa.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_paris_unique_santa.entitytemplate].pc_entitytype",
-      "name": "prof_paris_unique_santa",
-      "parent": "e9666c6c60f8bb2c"
-    },
     "e305a6be43382cdd": {
       "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
       "events": {
@@ -4257,12 +4133,6 @@
           "value": "ead3e69d52645598"
         }
       }
-    },
-    "e3380a150708d6d8": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_opulent_unique_pirate.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_opulent_unique_pirate.entitytemplate].pc_entitytype",
-      "name": "prof_opulent_unique_pirate",
-      "parent": "e9666c6c60f8bb2c"
     },
     "e33bd8a54c10c7b9": {
       "blueprint": "[modules:/zactorproxyentity.class].pc_entityblueprint",
@@ -4676,12 +4546,6 @@
         }
       }
     },
-    "e37c333386b49733": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_unique_ceo.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_unique_ceo.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_unique_ceo",
-      "parent": "e9666c6c60f8bb2c"
-    },
     "e37e53140ee6d0e4": {
       "blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
       "factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
@@ -4926,12 +4790,6 @@
         ]
       }
     },
-    "e3955ae8482cf1ad": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_civilian_customer.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_civilian_customer.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_civilian_customer",
-      "parent": "e9666c6c60f8bb2c"
-    },
     "e3ae1dc1b5ca0e8c": {
       "blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entityblueprint",
       "factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entitytype",
@@ -5115,50 +4973,6 @@
         "m_OutfitRepositoryID": {
           "type": "ZGuid",
           "value": "d814a076-f97e-41b2-9dd6-670aefed867c"
-        },
-        "m_aEnforcedOutfits": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "ee76f02499225cd2",
-            "ec83062379cc3a5a",
-            "e4a0a1ec79ff8d17",
-            "e60bc6615f28d760",
-            "e3955ae8482cf1ad",
-            "e6d3c1521f0c90dd",
-            "e051d2ee94a33b89",
-            "ec3fdb73413282bf",
-            "efdb14ed2a7d3ef4",
-            "e7d64363099a06bf",
-            "e1edd920440cc534",
-            "ec2700bc8dbee3d5",
-            "eb33b8060e4cab89",
-            "ee4c4bcf337972ac",
-            "e69e22e2b0d04095",
-            "e37c333386b49733",
-            "eb8442434916b5c6",
-            "ebcdff2a97cd8f25",
-            "e57e365cba53bf2f",
-            "ecbe6784c98f53e7",
-            "e077d555f528e7a0",
-            "e18979434a2a246e",
-            "e54e7046ca0cdc9f",
-            "e7ae0e615a07a1f1",
-            "e9046732a310c620",
-            "e93741dfa22a3eee",
-            "e5af63f9e54e7e19",
-            "e600a8c7f30516f5",
-            "ef8868f7577a209f",
-            "e152191c1e7d6392",
-            "eb8d309183af553c",
-            "eaaeac82c2d8c339",
-            "ee7c1a31541d709d",
-            "ea9e24572a7a6d65",
-            "eb442fef561e5209",
-            "e3380a150708d6d8",
-            "e2fa52b3b5d0e991",
-            "e947fb301ad064fd",
-            "e7d3080f998b06c7"
-          ]
         },
         "m_bStartEnabled": {
           "type": "bool",
@@ -6226,12 +6040,6 @@
         ]
       }
     },
-    "e4a0a1ec79ff8d17": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy.entitytemplate].pc_entitytype",
-      "name": "prof_greedy",
-      "parent": "e9666c6c60f8bb2c"
-    },
     "e4a41e91d1190c39": {
       "blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_inspect_front.entitytemplate].pc_entityblueprint",
       "events": {
@@ -6623,50 +6431,6 @@
           "type": "ZGuid",
           "value": "d814a076-f97e-41b2-9dd6-670aefed867c"
         },
-        "m_aEnforcedOutfits": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "ee76f02499225cd2",
-            "ec83062379cc3a5a",
-            "e4a0a1ec79ff8d17",
-            "e60bc6615f28d760",
-            "e3955ae8482cf1ad",
-            "e6d3c1521f0c90dd",
-            "e051d2ee94a33b89",
-            "ec3fdb73413282bf",
-            "efdb14ed2a7d3ef4",
-            "e7d64363099a06bf",
-            "e1edd920440cc534",
-            "ec2700bc8dbee3d5",
-            "eb33b8060e4cab89",
-            "ee4c4bcf337972ac",
-            "e69e22e2b0d04095",
-            "e37c333386b49733",
-            "eb8442434916b5c6",
-            "ebcdff2a97cd8f25",
-            "e57e365cba53bf2f",
-            "ecbe6784c98f53e7",
-            "e077d555f528e7a0",
-            "e18979434a2a246e",
-            "e54e7046ca0cdc9f",
-            "e7ae0e615a07a1f1",
-            "e9046732a310c620",
-            "e93741dfa22a3eee",
-            "e5af63f9e54e7e19",
-            "e600a8c7f30516f5",
-            "ef8868f7577a209f",
-            "e152191c1e7d6392",
-            "eb8d309183af553c",
-            "eaaeac82c2d8c339",
-            "ee7c1a31541d709d",
-            "ea9e24572a7a6d65",
-            "eb442fef561e5209",
-            "e3380a150708d6d8",
-            "e2fa52b3b5d0e991",
-            "e947fb301ad064fd",
-            "e7d3080f998b06c7"
-          ]
-        },
         "m_bStartEnabled": {
           "type": "bool",
           "value": false
@@ -6722,50 +6486,6 @@
         "m_OutfitRepositoryID": {
           "type": "ZGuid",
           "value": "d814a076-f97e-41b2-9dd6-670aefed867c"
-        },
-        "m_aEnforcedOutfits": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "ee76f02499225cd2",
-            "ec83062379cc3a5a",
-            "e4a0a1ec79ff8d17",
-            "e60bc6615f28d760",
-            "e3955ae8482cf1ad",
-            "e6d3c1521f0c90dd",
-            "e051d2ee94a33b89",
-            "ec3fdb73413282bf",
-            "efdb14ed2a7d3ef4",
-            "e7d64363099a06bf",
-            "e1edd920440cc534",
-            "ec2700bc8dbee3d5",
-            "eb33b8060e4cab89",
-            "ee4c4bcf337972ac",
-            "e69e22e2b0d04095",
-            "e37c333386b49733",
-            "eb8442434916b5c6",
-            "ebcdff2a97cd8f25",
-            "e57e365cba53bf2f",
-            "ecbe6784c98f53e7",
-            "e077d555f528e7a0",
-            "e18979434a2a246e",
-            "e54e7046ca0cdc9f",
-            "e7ae0e615a07a1f1",
-            "e9046732a310c620",
-            "e93741dfa22a3eee",
-            "e5af63f9e54e7e19",
-            "e600a8c7f30516f5",
-            "ef8868f7577a209f",
-            "e152191c1e7d6392",
-            "eb8d309183af553c",
-            "eaaeac82c2d8c339",
-            "ee7c1a31541d709d",
-            "ea9e24572a7a6d65",
-            "eb442fef561e5209",
-            "e3380a150708d6d8",
-            "e2fa52b3b5d0e991",
-            "e947fb301ad064fd",
-            "e7d3080f998b06c7"
-          ]
         },
         "m_bStartEnabled": {
           "type": "bool",
@@ -7112,12 +6832,6 @@
         }
       }
     },
-    "e54e7046ca0cdc9f": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_unique_retiredguard.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_unique_retiredguard.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_unique_retiredguard",
-      "parent": "e9666c6c60f8bb2c"
-    },
     "e54fd2728f294a87": {
       "blueprint": "[assembly:/_pro/design/templates/ld design assets/ld_helpers_hokkaido.template?/ld_intermediatescreenplay.entitytemplate].pc_entityblueprint",
       "events": {
@@ -7358,50 +7072,6 @@
           "type": "ZGuid",
           "value": "d814a076-f97e-41b2-9dd6-670aefed867c"
         },
-        "m_aEnforcedOutfits": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "ee76f02499225cd2",
-            "ec83062379cc3a5a",
-            "e4a0a1ec79ff8d17",
-            "e60bc6615f28d760",
-            "e3955ae8482cf1ad",
-            "e6d3c1521f0c90dd",
-            "e051d2ee94a33b89",
-            "ec3fdb73413282bf",
-            "efdb14ed2a7d3ef4",
-            "e7d64363099a06bf",
-            "e1edd920440cc534",
-            "ec2700bc8dbee3d5",
-            "eb33b8060e4cab89",
-            "ee4c4bcf337972ac",
-            "e69e22e2b0d04095",
-            "e37c333386b49733",
-            "eb8442434916b5c6",
-            "ebcdff2a97cd8f25",
-            "e57e365cba53bf2f",
-            "ecbe6784c98f53e7",
-            "e077d555f528e7a0",
-            "e18979434a2a246e",
-            "e54e7046ca0cdc9f",
-            "e7ae0e615a07a1f1",
-            "e9046732a310c620",
-            "e93741dfa22a3eee",
-            "e5af63f9e54e7e19",
-            "e600a8c7f30516f5",
-            "ef8868f7577a209f",
-            "e152191c1e7d6392",
-            "eb8d309183af553c",
-            "eaaeac82c2d8c339",
-            "ee7c1a31541d709d",
-            "ea9e24572a7a6d65",
-            "eb442fef561e5209",
-            "e3380a150708d6d8",
-            "e2fa52b3b5d0e991",
-            "e947fb301ad064fd",
-            "e7d3080f998b06c7"
-          ]
-        },
         "m_bStartEnabled": {
           "type": "bool",
           "value": false
@@ -7443,12 +7113,6 @@
           "fffffffffffffffe"
         ]
       }
-    },
-    "e57e365cba53bf2f": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_unique_itgoth.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_unique_itgoth.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_unique_itgoth",
-      "parent": "e9666c6c60f8bb2c"
     },
     "e585f1489495025e": {
       "blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entityblueprint",
@@ -7640,12 +7304,6 @@
         }
       }
     },
-    "e5af63f9e54e7e19": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_worker_it.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_worker_it.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_worker_it",
-      "parent": "e9666c6c60f8bb2c"
-    },
     "e5b1e83add44813c": {
       "blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
       "factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
@@ -7659,50 +7317,6 @@
         "m_OutfitRepositoryID": {
           "type": "ZGuid",
           "value": "d814a076-f97e-41b2-9dd6-670aefed867c"
-        },
-        "m_aEnforcedOutfits": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "ee76f02499225cd2",
-            "ec83062379cc3a5a",
-            "e4a0a1ec79ff8d17",
-            "e60bc6615f28d760",
-            "e3955ae8482cf1ad",
-            "e6d3c1521f0c90dd",
-            "e051d2ee94a33b89",
-            "ec3fdb73413282bf",
-            "efdb14ed2a7d3ef4",
-            "e7d64363099a06bf",
-            "e1edd920440cc534",
-            "ec2700bc8dbee3d5",
-            "eb33b8060e4cab89",
-            "ee4c4bcf337972ac",
-            "e69e22e2b0d04095",
-            "e37c333386b49733",
-            "eb8442434916b5c6",
-            "ebcdff2a97cd8f25",
-            "e57e365cba53bf2f",
-            "ecbe6784c98f53e7",
-            "e077d555f528e7a0",
-            "e18979434a2a246e",
-            "e54e7046ca0cdc9f",
-            "e7ae0e615a07a1f1",
-            "e9046732a310c620",
-            "e93741dfa22a3eee",
-            "e5af63f9e54e7e19",
-            "e600a8c7f30516f5",
-            "ef8868f7577a209f",
-            "e152191c1e7d6392",
-            "eb8d309183af553c",
-            "eaaeac82c2d8c339",
-            "ee7c1a31541d709d",
-            "ea9e24572a7a6d65",
-            "eb442fef561e5209",
-            "e3380a150708d6d8",
-            "e2fa52b3b5d0e991",
-            "e947fb301ad064fd",
-            "e7d3080f998b06c7"
-          ]
         },
         "m_bStartEnabled": {
           "type": "bool",
@@ -8231,12 +7845,6 @@
         }
       }
     },
-    "e600a8c7f30516f5": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_worker_maintenance.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_worker_maintenance.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_worker_maintenance",
-      "parent": "e9666c6c60f8bb2c"
-    },
     "e6028842f49d916f": {
       "blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/mr_stand_search_keys_ground.entitytemplate].pc_entityblueprint",
       "events": {
@@ -8371,12 +7979,6 @@
           "fffffffffffffffe"
         ]
       }
-    },
-    "e60bc6615f28d760": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_civilian.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_civilian.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_civilian",
-      "parent": "e9666c6c60f8bb2c"
     },
     "e60d720842e3e474": {
       "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
@@ -8843,12 +8445,6 @@
           "value": "ed3a9de98d0019cd"
         }
       }
-    },
-    "e69e22e2b0d04095": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_unique_assistant.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_unique_assistant.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_unique_assistant",
-      "parent": "e9666c6c60f8bb2c"
     },
     "e6a268703464904c": {
       "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
@@ -9337,12 +8933,6 @@
           "value": "e3617db2453d1aa4"
         }
       }
-    },
-    "e6d3c1521f0c90dd": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_civilian_vip.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_civilian_vip.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_civilian_vip",
-      "parent": "e9666c6c60f8bb2c"
     },
     "e6dad73de9f98809": {
       "blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entityblueprint",
@@ -10603,12 +10193,6 @@
         }
       }
     },
-    "e7ae0e615a07a1f1": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_worker.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_worker.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_worker",
-      "parent": "e9666c6c60f8bb2c"
-    },
     "e7ae81195521fd1e": {
       "blueprint": "[assembly:/_pro/design/templates/ld design assets/ld_helpers_hokkaido.template?/ld_intermediatescreenplay.entitytemplate].pc_entityblueprint",
       "events": {
@@ -10699,23 +10283,11 @@
         }
       }
     },
-    "e7d3080f998b06c7": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_stone.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_stone.entitytemplate].pc_entitytype",
-      "name": "prof_stone",
-      "parent": "e9666c6c60f8bb2c"
-    },
     "e7d460c09f7264a0": {
       "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
       "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
       "name": "Target 35 routine started",
       "parent": "e5b6d3d67702fdf0"
-    },
-    "e7d64363099a06bf": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_guard_swat.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_guard_swat.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_guard_swat",
-      "parent": "e9666c6c60f8bb2c"
     },
     "e7db47460929c609": {
       "blueprint": "[assembly:/_pro/design/gamecore/escorthelpers.template?/escortsituation.entitytemplate].pc_entityblueprint",
@@ -12127,12 +11699,6 @@
         }
       }
     },
-    "e9046732a310c620": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_worker_accountmanager.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_worker_accountmanager.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_worker_accountmanager",
-      "parent": "e9666c6c60f8bb2c"
-    },
     "e90d1c3094b86013": {
       "blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entityblueprint",
       "factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entitytype",
@@ -12370,12 +11936,6 @@
         ]
       }
     },
-    "e93741dfa22a3eee": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_worker_investmentbanker.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_worker_investmentbanker.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_worker_investmentbanker",
-      "parent": "e9666c6c60f8bb2c"
-    },
     "e937b8e76f9361ed": {
       "blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_paperwork_100cm.entitytemplate].pc_entityblueprint",
       "events": {
@@ -12539,12 +12099,6 @@
         }
       }
     },
-    "e947fb301ad064fd": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_sniper.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_sniper.entitytemplate].pc_entitytype",
-      "name": "prof_sniper",
-      "parent": "e9666c6c60f8bb2c"
-    },
     "e94f9b272cb66084": {
       "blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
       "factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
@@ -12644,12 +12198,6 @@
           "value": "e6978417a41770bc"
         }
       }
-    },
-    "e9666c6c60f8bb2c": {
-      "blueprint": "[modules:/zentity.class].pc_entityblueprint",
-      "factory": "[modules:/zentity.class].pc_entitytype",
-      "name": "CrossGhost bodyguard enforcement (every disguise)",
-      "parent": "fffffffffffffffe"
     },
     "e96fde0b05f0351e": {
       "blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_sit_couch_relaxed.entitytemplate].pc_entityblueprint",
@@ -13519,50 +13067,6 @@
           "type": "ZGuid",
           "value": "d814a076-f97e-41b2-9dd6-670aefed867c"
         },
-        "m_aEnforcedOutfits": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "ee76f02499225cd2",
-            "ec83062379cc3a5a",
-            "e4a0a1ec79ff8d17",
-            "e60bc6615f28d760",
-            "e3955ae8482cf1ad",
-            "e6d3c1521f0c90dd",
-            "e051d2ee94a33b89",
-            "ec3fdb73413282bf",
-            "efdb14ed2a7d3ef4",
-            "e7d64363099a06bf",
-            "e1edd920440cc534",
-            "ec2700bc8dbee3d5",
-            "eb33b8060e4cab89",
-            "ee4c4bcf337972ac",
-            "e69e22e2b0d04095",
-            "e37c333386b49733",
-            "eb8442434916b5c6",
-            "ebcdff2a97cd8f25",
-            "e57e365cba53bf2f",
-            "ecbe6784c98f53e7",
-            "e077d555f528e7a0",
-            "e18979434a2a246e",
-            "e54e7046ca0cdc9f",
-            "e7ae0e615a07a1f1",
-            "e9046732a310c620",
-            "e93741dfa22a3eee",
-            "e5af63f9e54e7e19",
-            "e600a8c7f30516f5",
-            "ef8868f7577a209f",
-            "e152191c1e7d6392",
-            "eb8d309183af553c",
-            "eaaeac82c2d8c339",
-            "ee7c1a31541d709d",
-            "ea9e24572a7a6d65",
-            "eb442fef561e5209",
-            "e3380a150708d6d8",
-            "e2fa52b3b5d0e991",
-            "e947fb301ad064fd",
-            "e7d3080f998b06c7"
-          ]
-        },
         "m_bStartEnabled": {
           "type": "bool",
           "value": false
@@ -14232,50 +13736,6 @@
           "type": "ZGuid",
           "value": "d814a076-f97e-41b2-9dd6-670aefed867c"
         },
-        "m_aEnforcedOutfits": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "ee76f02499225cd2",
-            "ec83062379cc3a5a",
-            "e4a0a1ec79ff8d17",
-            "e60bc6615f28d760",
-            "e3955ae8482cf1ad",
-            "e6d3c1521f0c90dd",
-            "e051d2ee94a33b89",
-            "ec3fdb73413282bf",
-            "efdb14ed2a7d3ef4",
-            "e7d64363099a06bf",
-            "e1edd920440cc534",
-            "ec2700bc8dbee3d5",
-            "eb33b8060e4cab89",
-            "ee4c4bcf337972ac",
-            "e69e22e2b0d04095",
-            "e37c333386b49733",
-            "eb8442434916b5c6",
-            "ebcdff2a97cd8f25",
-            "e57e365cba53bf2f",
-            "ecbe6784c98f53e7",
-            "e077d555f528e7a0",
-            "e18979434a2a246e",
-            "e54e7046ca0cdc9f",
-            "e7ae0e615a07a1f1",
-            "e9046732a310c620",
-            "e93741dfa22a3eee",
-            "e5af63f9e54e7e19",
-            "e600a8c7f30516f5",
-            "ef8868f7577a209f",
-            "e152191c1e7d6392",
-            "eb8d309183af553c",
-            "eaaeac82c2d8c339",
-            "ee7c1a31541d709d",
-            "ea9e24572a7a6d65",
-            "eb442fef561e5209",
-            "e3380a150708d6d8",
-            "e2fa52b3b5d0e991",
-            "e947fb301ad064fd",
-            "e7d3080f998b06c7"
-          ]
-        },
         "m_bStartEnabled": {
           "type": "bool",
           "value": false
@@ -14569,12 +14029,6 @@
         }
       }
     },
-    "ea9e24572a7a6d65": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_knight.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_knight.entitytemplate].pc_entitytype",
-      "name": "prof_knight",
-      "parent": "e9666c6c60f8bb2c"
-    },
     "ea9e26786d3f39d2": {
       "blueprint": "[modules:/zactoralivecondition.class].pc_entityblueprint",
       "events": {
@@ -14610,12 +14064,6 @@
           "value": "4f2f4e60-d7f0-407b-b624-de880f9e3015"
         }
       }
-    },
-    "eaaeac82c2d8c339": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_worker_tier3.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_worker_tier3.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_worker_tier3",
-      "parent": "e9666c6c60f8bb2c"
     },
     "eaaee30055cbc249": {
       "blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
@@ -15558,12 +15006,6 @@
         }
       }
     },
-    "eb33b8060e4cab89": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_unique.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_unique.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_unique",
-      "parent": "e9666c6c60f8bb2c"
-    },
     "eb3f3fec2350be22": {
       "blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entityblueprint",
       "factory": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entitytype",
@@ -15640,12 +15082,6 @@
           "value": "e0efe222be5b848d"
         }
       }
-    },
-    "eb442fef561e5209": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_lucasgrey.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_lucasgrey.entitytemplate].pc_entitytype",
-      "name": "prof_lucasgrey",
-      "parent": "e9666c6c60f8bb2c"
     },
     "eb4bae3698962e43": {
       "blueprint": "[modules:/zactorproxyentity.class].pc_entityblueprint",
@@ -15808,50 +15244,6 @@
           "type": "ZGuid",
           "value": "d814a076-f97e-41b2-9dd6-670aefed867c"
         },
-        "m_aEnforcedOutfits": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "ee76f02499225cd2",
-            "ec83062379cc3a5a",
-            "e4a0a1ec79ff8d17",
-            "e60bc6615f28d760",
-            "e3955ae8482cf1ad",
-            "e6d3c1521f0c90dd",
-            "e051d2ee94a33b89",
-            "ec3fdb73413282bf",
-            "efdb14ed2a7d3ef4",
-            "e7d64363099a06bf",
-            "e1edd920440cc534",
-            "ec2700bc8dbee3d5",
-            "eb33b8060e4cab89",
-            "ee4c4bcf337972ac",
-            "e69e22e2b0d04095",
-            "e37c333386b49733",
-            "eb8442434916b5c6",
-            "ebcdff2a97cd8f25",
-            "e57e365cba53bf2f",
-            "ecbe6784c98f53e7",
-            "e077d555f528e7a0",
-            "e18979434a2a246e",
-            "e54e7046ca0cdc9f",
-            "e7ae0e615a07a1f1",
-            "e9046732a310c620",
-            "e93741dfa22a3eee",
-            "e5af63f9e54e7e19",
-            "e600a8c7f30516f5",
-            "ef8868f7577a209f",
-            "e152191c1e7d6392",
-            "eb8d309183af553c",
-            "eaaeac82c2d8c339",
-            "ee7c1a31541d709d",
-            "ea9e24572a7a6d65",
-            "eb442fef561e5209",
-            "e3380a150708d6d8",
-            "e2fa52b3b5d0e991",
-            "e947fb301ad064fd",
-            "e7d3080f998b06c7"
-          ]
-        },
         "m_bStartEnabled": {
           "type": "bool",
           "value": false
@@ -15919,18 +15311,6 @@
           "value": "e3edaba386fe9870"
         }
       }
-    },
-    "eb8442434916b5c6": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_unique_fabian.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_unique_fabian.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_unique_fabian",
-      "parent": "e9666c6c60f8bb2c"
-    },
-    "eb8d309183af553c": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_worker_tier2.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_worker_tier2.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_worker_tier2",
-      "parent": "e9666c6c60f8bb2c"
     },
     "eba0b8f07403a634": {
       "blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
@@ -16163,12 +15543,6 @@
           "value": 100000
         }
       }
-    },
-    "ebcdff2a97cd8f25": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_unique_firedbanker.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_unique_firedbanker.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_unique_firedbanker",
-      "parent": "e9666c6c60f8bb2c"
     },
     "ebcfd0a9a5bbe69b": {
       "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
@@ -16651,12 +16025,6 @@
         }
       }
     },
-    "ec2700bc8dbee3d5": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_guard_tier2.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_guard_tier2.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_guard_tier2",
-      "parent": "e9666c6c60f8bb2c"
-    },
     "ec2aee09a66bdfcd": {
       "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
       "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
@@ -16725,12 +16093,6 @@
           "fffffffffffffffe"
         ]
       }
-    },
-    "ec3fdb73413282bf": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_guard_highsecurity.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_guard_highsecurity.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_guard_highsecurity",
-      "parent": "e9666c6c60f8bb2c"
     },
     "ec4327c513132427": {
       "blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
@@ -17193,12 +16555,6 @@
         ]
       }
     },
-    "ec83062379cc3a5a": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_global_unique.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_global_unique.entitytemplate].pc_entitytype",
-      "name": "prof_global_unique",
-      "parent": "e9666c6c60f8bb2c"
-    },
     "ec8656829641c338": {
       "blueprint": "[modules:/zactorpickereffectdrama.class].pc_entityblueprint",
       "factory": "[modules:/zactorpickereffectdrama.class].pc_entitytype",
@@ -17650,12 +17006,6 @@
           "value": "ec303d384ec27e54"
         }
       }
-    },
-    "ecbe6784c98f53e7": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_unique_jobapplicant.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_unique_jobapplicant.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_unique_jobapplicant",
-      "parent": "e9666c6c60f8bb2c"
     },
     "ecc2b7e356bfc25b": {
       "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
@@ -19553,12 +18903,6 @@
         }
       }
     },
-    "ee4c4bcf337972ac": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_unique_architect.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_unique_architect.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_unique_architect",
-      "parent": "e9666c6c60f8bb2c"
-    },
     "ee52a6c516e4bd94": {
       "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
       "events": {
@@ -19665,12 +19009,6 @@
         }
       }
     },
-    "ee76f02499225cd2": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_agent47.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_agent47.entitytemplate].pc_entitytype",
-      "name": "prof_agent47",
-      "parent": "e9666c6c60f8bb2c"
-    },
     "ee77bac15bbb5e1e": {
       "blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
       "factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
@@ -19712,12 +19050,6 @@
           "value": false
         }
       }
-    },
-    "ee7c1a31541d709d": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_hokkaido_civilian_patient.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_hokkaido_civilian_patient.entitytemplate].pc_entitytype",
-      "name": "prof_hokkaido_civilian_patient",
-      "parent": "e9666c6c60f8bb2c"
     },
     "ee7d45e6159df4a4": {
       "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
@@ -20811,12 +20143,6 @@
         }
       }
     },
-    "ef8868f7577a209f": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_worker_teller.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_worker_teller.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_worker_teller",
-      "parent": "e9666c6c60f8bb2c"
-    },
     "ef89a31a77a96719": {
       "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
       "events": {
@@ -21201,12 +20527,6 @@
       "factory": "[modules:/zentity.class].pc_entitytype",
       "name": "Target 40 guard areas",
       "parent": "ee052dd4986b77f8"
-    },
-    "efdb14ed2a7d3ef4": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_guard_lowsecurity.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_greedy_guard_lowsecurity.entitytemplate].pc_entitytype",
-      "name": "prof_greedy_guard_lowsecurity",
-      "parent": "e9666c6c60f8bb2c"
     },
     "efe3647fc70d6516": {
       "blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",

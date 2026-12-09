@@ -39,6 +39,11 @@
       "name": "GhostModeCreator appearance catalog v1",
       "parent": "fffffffffffffffe",
       "text": "{\"charset\":0,\"name\":\"Ignat Kirillov\",\"outfit\":\"5C419EDC-203D-4736-8CD9-BED24E34171C\",\"variation\":2}"
+    },
+    {
+      "name": "GhostModeCreator bodyguard enforcers v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"off\":true}"
     }
   ],
   "entities": {

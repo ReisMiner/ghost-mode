@@ -1,5 +1,16 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "name": "GhostModeCreator unlocked doors v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"locked\":[{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"0080f9cdf7e9e468\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"0416c32c5513a1fc\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"08a88efd59189f98\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"11ab0808fe632f4f\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"13fa155219c899ea\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"26215781c2db4eae\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"2787dbbda7cd0a0c\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"3534a9acbcdfb2c3\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"384f339a12bd4db0\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"3acfe841698472a4\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"3b9638bd1f384a2b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"3ded9dddd5dd9da1\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"3f2e59b05b2bacc9\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"4bf597351980425b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"4e94f2dfa6a74a84\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"53bfada4331034c7\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"551d42a29a989da2\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"58c2d90b9c13ba98\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"5ab02e9a831e5223\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"628b62fe3bcc0dc6\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"6a02bfbe15ccbe31\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"6a32228ec8bb2bfb\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"6a4e61fc7c37c6ea\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"6b3249aed1734e04\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"6bbf539a71208730\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"7161f48784140e08\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"72c7538b81be2048\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"804e70275917ecf9\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"8290301475d9a4d4\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"8689ff4c88f3fb1e\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"8ab5f490165539a1\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"915ff2336316050b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"9420ac1630ced827\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"97fea1b499ee1df8\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"a047579fb20d4001\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"a4c718bf4d9d83b1\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"aa8da1441c838189\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"bee790c037f9f7c9\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"c89ba81ef23c75ef\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"c90ac11c9975ecd9\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"dc32ce680052819a\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"de37914c8e4e12fb\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"e5ba05e9beefac90\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"e61c91c2b4f4d8f9\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"e7d7f0e65785df72\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"e8ede7ffb587bae3\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"ed7d9b0cc2159aa9\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"efca50a7ceadeb03\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"f3f5eb0a24653a21\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"f43b5743ee70d4b9\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"fbca2296dfca81af\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"fe60c227dec3e802\"}],\"rfid\":[]}"
+    },
+    {
+      "name": "GhostModeCreator no disguise enforcers v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"actors\":[{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"04fee80456be1988\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"105b5b884721c5d1\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"145a722759b94c6b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"239d82693e24ae21\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"23e2f9ed408bf5fe\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"2883fb089a1dcbc7\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"2c7799fa5e722ca9\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"2fb46aaa8794af75\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"3a05d5366c5ab82d\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"5e81a9fe71807bf7\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"5eb34d5e7e4deb9f\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"6978215a7a0e93f5\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"69b724b1402c74bb\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"86e7a965c9b2e856\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"8e2308727f4d0731\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"9a2afff6c42737a6\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"b010ea7431dacd10\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"b0e19b2ed7ec3df0\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"b3570ee9309238ba\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"c071d46c75ba13f3\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"c2b7d67578523fe6\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"c30a05ee47f9bee9\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"d45e8d2d89f5cdec\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"e8c78be00d084052\"}]}"
+    }
+  ],
   "entities": {
     "c012385ce13fcf35": {
       "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
@@ -5374,13 +5385,340 @@
       "parent": null
     }
   },
-  "externalScenes": [],
+  "externalScenes": [
+    "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype"
+  ],
   "extraBlueprintDependencies": [],
   "extraFactoryDependencies": [],
   "overrideDeletes": [],
   "pinConnectionOverrideDeletes": [],
   "pinConnectionOverrides": [],
-  "propertyOverrides": [],
+  "propertyOverrides": [
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "0080f9cdf7e9e468"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "0416c32c5513a1fc"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "08a88efd59189f98"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "11ab0808fe632f4f"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "13fa155219c899ea"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "26215781c2db4eae"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "2787dbbda7cd0a0c"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "3534a9acbcdfb2c3"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "384f339a12bd4db0"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "3acfe841698472a4"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "3b9638bd1f384a2b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "3ded9dddd5dd9da1"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "3f2e59b05b2bacc9"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "4bf597351980425b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "4e94f2dfa6a74a84"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "53bfada4331034c7"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "551d42a29a989da2"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "58c2d90b9c13ba98"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "5ab02e9a831e5223"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "628b62fe3bcc0dc6"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "6a02bfbe15ccbe31"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "6a32228ec8bb2bfb"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "6a4e61fc7c37c6ea"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "6b3249aed1734e04"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "6bbf539a71208730"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "7161f48784140e08"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "72c7538b81be2048"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "804e70275917ecf9"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "8290301475d9a4d4"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "8689ff4c88f3fb1e"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "8ab5f490165539a1"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "915ff2336316050b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "9420ac1630ced827"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "97fea1b499ee1df8"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "a047579fb20d4001"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "a4c718bf4d9d83b1"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "aa8da1441c838189"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "bee790c037f9f7c9"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "c89ba81ef23c75ef"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "c90ac11c9975ecd9"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "dc32ce680052819a"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "de37914c8e4e12fb"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "e5ba05e9beefac90"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "e61c91c2b4f4d8f9"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "e7d7f0e65785df72"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "e8ede7ffb587bae3"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "ed7d9b0cc2159aa9"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "efca50a7ceadeb03"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "f3f5eb0a24653a21"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "f43b5743ee70d4b9"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "fbca2296dfca81af"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "fe60c227dec3e802"
+        }
+      ],
+      "properties": {
+        "m_bIsLocked": {
+          "type": "bool",
+          "value": false
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "04fee80456be1988"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "105b5b884721c5d1"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "145a722759b94c6b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "239d82693e24ae21"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "23e2f9ed408bf5fe"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "2883fb089a1dcbc7"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "2c7799fa5e722ca9"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "2fb46aaa8794af75"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "3a05d5366c5ab82d"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "5e81a9fe71807bf7"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "5eb34d5e7e4deb9f"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "6978215a7a0e93f5"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "69b724b1402c74bb"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "86e7a965c9b2e856"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "8e2308727f4d0731"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "9a2afff6c42737a6"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "b010ea7431dacd10"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "b0e19b2ed7ec3df0"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "b3570ee9309238ba"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "c071d46c75ba13f3"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "c2b7d67578523fe6"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "c30a05ee47f9bee9"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "d45e8d2d89f5cdec"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+          "ref": "e8c78be00d084052"
+        }
+      ],
+      "properties": {
+        "m_aEnforcedOutfits": {
+          "type": "TArray<SEntityTemplateReference>",
+          "value": []
+        }
+      }
+    }
+  ],
   "quickEntityVersion": 3.1,
   "rootEntity": "fffffffffffffffe",
   "subType": "brick",

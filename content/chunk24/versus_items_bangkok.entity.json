@@ -1,5 +1,16 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "name": "GhostModeCreator unlocked doors v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"locked\":[{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype\",\"ref\":\"01b924e3aeaf9e93\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype\",\"ref\":\"14c555a0d29d689b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype\",\"ref\":\"176a7f9e9768ba9f\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype\",\"ref\":\"1fb35d4bbdaa4c8f\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype\",\"ref\":\"243ad73e91594e35\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype\",\"ref\":\"2871360b51577cae\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype\",\"ref\":\"3676e9f5d17ff77d\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype\",\"ref\":\"4971f52c9139350b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype\",\"ref\":\"50a44a42544f872f\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype\",\"ref\":\"628c4f0402b2c81a\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype\",\"ref\":\"6720bce000a8b6c9\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype\",\"ref\":\"6f0a7f3f45a82cb2\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype\",\"ref\":\"7657c8c31150e4f0\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype\",\"ref\":\"b997a2b164928b4b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype\",\"ref\":\"c0e24ce1927f116a\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype\",\"ref\":\"d6dc4da1ba2c08c8\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype\",\"ref\":\"e26b6e7f4e5887b3\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype\",\"ref\":\"ec42e8803a8b2255\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype\",\"ref\":\"f7d4b3cf3bf6b566\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype\",\"ref\":\"ff771a6cf0e4825d\"}],\"rfid\":[]}"
+    },
+    {
+      "name": "GhostModeCreator no disguise enforcers v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"actors\":[{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"041da9b4b776c383\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"08c989f9f17e4f91\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"0a3014cbdda788b8\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"0f83d8b79079b12a\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"1047ddf5e2c0afa5\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"179b32120e4b8db6\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"1b9e01dbcab16fbe\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"1eff03981ac43894\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"33381ab7b98cf644\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"3ca54b7e9d2a3551\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"3eef65ba46025c51\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"596776e1e5bf5517\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"5b94b9d5875fd4f3\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"622ac72368675319\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"639b3e0b3283b487\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"639ddf1302a82f28\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"66ea350533006800\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"7503c671734e1a18\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"7720beb6233a32e7\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"7e6c8426f8e4e7c4\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"8149518f8aebcb0a\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"817548ff6e0c049a\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"837b7b8ee1661d95\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"85227f2b9aefb71d\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"925c60fa4f654f27\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"927f8c3164a61c06\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"98db34e145799013\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"995fe5c78f0d035b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"a5b1247b97393a44\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"a79fe4c4c129613c\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"ab9efc66d8deb5aa\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"ad14801a30fa4666\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"c326f64993e7f43d\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"c917679dfb584b34\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"ca525980ed52c9ae\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"d89f20d381162b27\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"e39f0862dec6d5e8\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"eef7f319d7496abd\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"f46de10039b9d318\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"f83f487ff554b1b1\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"f8c1c0ead3a857d7\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype\",\"ref\":\"ff30477e97b9ddae\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_arrival.brick].pc_entitytype\",\"ref\":\"af4568d62ef3dfa3\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_atrium_interior.brick].pc_entitytype\",\"ref\":\"68bb96c24e7b24b1\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_atrium_interior.brick].pc_entitytype\",\"ref\":\"b4641c40ade9007e\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype\",\"ref\":\"0c8d71cce0647063\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype\",\"ref\":\"21b56722bca0947e\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype\",\"ref\":\"243a03ec8dee5b7a\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype\",\"ref\":\"47cfab8abe04555b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype\",\"ref\":\"4c5b6e73aea0dd7c\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype\",\"ref\":\"4fbd504bfafa261e\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype\",\"ref\":\"52449d60b3bf859d\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype\",\"ref\":\"84745166407f6bdb\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype\",\"ref\":\"9ef91cd7e92c02bc\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype\",\"ref\":\"ae911b301434e868\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype\",\"ref\":\"fdd286885cc26904\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_deliveryarea.brick].pc_entitytype\",\"ref\":\"53fc47734dccd526\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype\",\"ref\":\"8c5fbc29aa08def3\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_kitchen.brick].pc_entitytype\",\"ref\":\"097ba7fd45c71809\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_kitchen.brick].pc_entitytype\",\"ref\":\"aa6f1937f350e486\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_kitchen.brick].pc_entitytype\",\"ref\":\"aba3a351c18ed679\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_kitchen.brick].pc_entitytype\",\"ref\":\"b5ef2cb5d2f7dc49\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_kitchen.brick].pc_entitytype\",\"ref\":\"dfe79ddb67cbb18c\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_restaurant_dining.brick].pc_entitytype\",\"ref\":\"2eba3851023e7ce4\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_restaurant_dining.brick].pc_entitytype\",\"ref\":\"48598bd86eedc6c1\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_restaurant_dining.brick].pc_entitytype\",\"ref\":\"8df8730d95123ac1\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_restaurant_dining.brick].pc_entitytype\",\"ref\":\"920f2c9938725121\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_restaurant_lounge.brick].pc_entitytype\",\"ref\":\"56d0de403d1602f5\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_sidegarden.brick].pc_entitytype\",\"ref\":\"40a055083347f916\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/bangkok/npc_ambient_sidegarden.brick].pc_entitytype\",\"ref\":\"d201bf2a63b20385\"}]}"
+    }
+  ],
   "entities": {
     "c0074add5edfefc5": {
       "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
@@ -12693,13 +12704,406 @@
       "parent": null
     }
   },
-  "externalScenes": [],
+  "externalScenes": [
+    "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+    "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+    "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_arrival.brick].pc_entitytype",
+    "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_atrium_interior.brick].pc_entitytype",
+    "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype",
+    "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_deliveryarea.brick].pc_entitytype",
+    "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype",
+    "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_kitchen.brick].pc_entitytype",
+    "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_restaurant_dining.brick].pc_entitytype",
+    "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_restaurant_lounge.brick].pc_entitytype",
+    "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_sidegarden.brick].pc_entitytype"
+  ],
   "extraBlueprintDependencies": [],
   "extraFactoryDependencies": [],
   "overrideDeletes": [],
   "pinConnectionOverrideDeletes": [],
   "pinConnectionOverrides": [],
-  "propertyOverrides": [],
+  "propertyOverrides": [
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+          "ref": "01b924e3aeaf9e93"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+          "ref": "14c555a0d29d689b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+          "ref": "176a7f9e9768ba9f"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+          "ref": "1fb35d4bbdaa4c8f"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+          "ref": "243ad73e91594e35"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+          "ref": "2871360b51577cae"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+          "ref": "3676e9f5d17ff77d"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+          "ref": "4971f52c9139350b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+          "ref": "50a44a42544f872f"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+          "ref": "628c4f0402b2c81a"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+          "ref": "6720bce000a8b6c9"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+          "ref": "6f0a7f3f45a82cb2"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+          "ref": "7657c8c31150e4f0"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+          "ref": "b997a2b164928b4b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+          "ref": "c0e24ce1927f116a"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+          "ref": "d6dc4da1ba2c08c8"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+          "ref": "e26b6e7f4e5887b3"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+          "ref": "ec42e8803a8b2255"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+          "ref": "f7d4b3cf3bf6b566"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/location.brick].pc_entitytype",
+          "ref": "ff771a6cf0e4825d"
+        }
+      ],
+      "properties": {
+        "m_bIsLocked": {
+          "type": "bool",
+          "value": false
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "041da9b4b776c383"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "08c989f9f17e4f91"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "0a3014cbdda788b8"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "0f83d8b79079b12a"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "1047ddf5e2c0afa5"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "179b32120e4b8db6"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "1b9e01dbcab16fbe"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "1eff03981ac43894"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "33381ab7b98cf644"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "3ca54b7e9d2a3551"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "3eef65ba46025c51"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "596776e1e5bf5517"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "5b94b9d5875fd4f3"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "622ac72368675319"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "639b3e0b3283b487"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "639ddf1302a82f28"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "66ea350533006800"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "7503c671734e1a18"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "7720beb6233a32e7"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "7e6c8426f8e4e7c4"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "8149518f8aebcb0a"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "817548ff6e0c049a"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "837b7b8ee1661d95"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "85227f2b9aefb71d"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "925c60fa4f654f27"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "927f8c3164a61c06"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "98db34e145799013"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "995fe5c78f0d035b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "a5b1247b97393a44"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "a79fe4c4c129613c"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "ab9efc66d8deb5aa"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "ad14801a30fa4666"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "c326f64993e7f43d"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "c917679dfb584b34"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "ca525980ed52c9ae"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "d89f20d381162b27"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "e39f0862dec6d5e8"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "eef7f319d7496abd"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "f46de10039b9d318"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "f83f487ff554b1b1"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "f8c1c0ead3a857d7"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/mission_tiger.brick].pc_entitytype",
+          "ref": "ff30477e97b9ddae"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_arrival.brick].pc_entitytype",
+          "ref": "af4568d62ef3dfa3"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_atrium_interior.brick].pc_entitytype",
+          "ref": "68bb96c24e7b24b1"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_atrium_interior.brick].pc_entitytype",
+          "ref": "b4641c40ade9007e"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype",
+          "ref": "0c8d71cce0647063"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype",
+          "ref": "21b56722bca0947e"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype",
+          "ref": "243a03ec8dee5b7a"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype",
+          "ref": "47cfab8abe04555b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype",
+          "ref": "4c5b6e73aea0dd7c"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype",
+          "ref": "4fbd504bfafa261e"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype",
+          "ref": "52449d60b3bf859d"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype",
+          "ref": "84745166407f6bdb"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype",
+          "ref": "9ef91cd7e92c02bc"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype",
+          "ref": "ae911b301434e868"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_basement.brick].pc_entitytype",
+          "ref": "fdd286885cc26904"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_deliveryarea.brick].pc_entitytype",
+          "ref": "53fc47734dccd526"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_guardroom.brick].pc_entitytype",
+          "ref": "8c5fbc29aa08def3"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_kitchen.brick].pc_entitytype",
+          "ref": "097ba7fd45c71809"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_kitchen.brick].pc_entitytype",
+          "ref": "aa6f1937f350e486"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_kitchen.brick].pc_entitytype",
+          "ref": "aba3a351c18ed679"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_kitchen.brick].pc_entitytype",
+          "ref": "b5ef2cb5d2f7dc49"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_kitchen.brick].pc_entitytype",
+          "ref": "dfe79ddb67cbb18c"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_restaurant_dining.brick].pc_entitytype",
+          "ref": "2eba3851023e7ce4"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_restaurant_dining.brick].pc_entitytype",
+          "ref": "48598bd86eedc6c1"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_restaurant_dining.brick].pc_entitytype",
+          "ref": "8df8730d95123ac1"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_restaurant_dining.brick].pc_entitytype",
+          "ref": "920f2c9938725121"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_restaurant_lounge.brick].pc_entitytype",
+          "ref": "56d0de403d1602f5"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_sidegarden.brick].pc_entitytype",
+          "ref": "40a055083347f916"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/bangkok/npc_ambient_sidegarden.brick].pc_entitytype",
+          "ref": "d201bf2a63b20385"
+        }
+      ],
+      "properties": {
+        "m_aEnforcedOutfits": {
+          "type": "TArray<SEntityTemplateReference>",
+          "value": []
+        }
+      }
+    }
+  ],
   "quickEntityVersion": 3.1,
   "rootEntity": "fffffffffffffffe",
   "subType": "brick",

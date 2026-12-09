@@ -1,5 +1,16 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "name": "GhostModeCreator unlocked doors v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"locked\":[{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"12bcbe204d96f25b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"1ca45d83ca9d5bb5\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"28055f98d771de9f\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"2843668f5c8a3dbe\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"2afbdd7e3329f33b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"44aeda449808c47b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"4cfaca92a649f3d6\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"71832670998942b0\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"7cfbd962579dc1b6\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"9ef9d6ef5b2d69f1\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"ac32cdf460c513a6\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"cfcef5561ff56894\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"f64c6ea1c5b5ab61\"}],\"rfid\":[]}"
+    },
+    {
+      "name": "GhostModeCreator no disguise enforcers v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"actors\":[{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"00969ca41867647f\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"0152158bb07a42bf\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"029483895bf33bb8\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"079bd6dbbc4e939e\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"08e29c63e7283570\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"09750db40fd8c296\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"0be0717335c2d63f\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"0d83c4e839bcf605\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"12f1f8b87ed48246\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"25ebec9906c08202\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"2c0ea42d3d8424ca\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"2d83244099fe49fc\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"3a78519d00b9fa19\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"3edffdfcbc64ec02\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"4310acc485406f34\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"4582e1202916d648\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"4863b2a0282a8750\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"4e052d7e5824513b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"515b4249f77cf794\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"5be971fb5627024d\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"5ded89f3231890fc\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"65ad5b054abe7efe\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"71ae638ac062f61f\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"7eb5d8852805c70b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"889875c4de32d2ff\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"897dae0334c7966e\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"8b01064c9960cc9d\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"8f884d0187cb0d5b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"8fd5d30c9cee43f6\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"90ae27e5e60ef81a\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"9bcc8b68d1af66a3\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"a5a50868df9e349c\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"aaa366a0db4a0a0b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"ad96668c6c9e33e1\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"b62cabecb1293c7a\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"b90d1c9e643511b4\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"b9af3ee7d6b19ba2\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"be4a31287b2b3cbc\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"c3110e905538590b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"c6c5d8f201d86e07\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"d8571bd2f8e74a24\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"da24070099b1b1c1\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"dcaae0a43a4a1531\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"dd49870582fd47ac\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"dd5b1344d87516c2\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"ede697badf974d1b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"f6da96d86596c42a\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype\",\"ref\":\"f92f0fa335caab87\"}]}"
+    }
+  ],
   "entities": {
     "c0011fc7e9841b5a": {
       "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
@@ -6729,13 +6740,280 @@
       "parent": null
     }
   },
-  "externalScenes": [],
+  "externalScenes": [
+    "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype"
+  ],
   "extraBlueprintDependencies": [],
   "extraFactoryDependencies": [],
   "overrideDeletes": [],
   "pinConnectionOverrideDeletes": [],
   "pinConnectionOverrides": [],
-  "propertyOverrides": [],
+  "propertyOverrides": [
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "12bcbe204d96f25b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "1ca45d83ca9d5bb5"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "28055f98d771de9f"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "2843668f5c8a3dbe"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "2afbdd7e3329f33b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "44aeda449808c47b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "4cfaca92a649f3d6"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "71832670998942b0"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "7cfbd962579dc1b6"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "9ef9d6ef5b2d69f1"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "ac32cdf460c513a6"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "cfcef5561ff56894"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "f64c6ea1c5b5ab61"
+        }
+      ],
+      "properties": {
+        "m_bIsLocked": {
+          "type": "bool",
+          "value": false
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "00969ca41867647f"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "0152158bb07a42bf"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "029483895bf33bb8"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "079bd6dbbc4e939e"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "08e29c63e7283570"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "09750db40fd8c296"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "0be0717335c2d63f"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "0d83c4e839bcf605"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "12f1f8b87ed48246"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "25ebec9906c08202"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "2c0ea42d3d8424ca"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "2d83244099fe49fc"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "3a78519d00b9fa19"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "3edffdfcbc64ec02"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "4310acc485406f34"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "4582e1202916d648"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "4863b2a0282a8750"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "4e052d7e5824513b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "515b4249f77cf794"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "5be971fb5627024d"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "5ded89f3231890fc"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "65ad5b054abe7efe"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "71ae638ac062f61f"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "7eb5d8852805c70b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "889875c4de32d2ff"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "897dae0334c7966e"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "8b01064c9960cc9d"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "8f884d0187cb0d5b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "8fd5d30c9cee43f6"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "90ae27e5e60ef81a"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "9bcc8b68d1af66a3"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "a5a50868df9e349c"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "aaa366a0db4a0a0b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "ad96668c6c9e33e1"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "b62cabecb1293c7a"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "b90d1c9e643511b4"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "b9af3ee7d6b19ba2"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "be4a31287b2b3cbc"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "c3110e905538590b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "c6c5d8f201d86e07"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "d8571bd2f8e74a24"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "da24070099b1b1c1"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "dcaae0a43a4a1531"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "dd49870582fd47ac"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "dd5b1344d87516c2"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "ede697badf974d1b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "f6da96d86596c42a"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/golden/mission_gecko/scenario_gecko.brick].pc_entitytype",
+          "ref": "f92f0fa335caab87"
+        }
+      ],
+      "properties": {
+        "m_aEnforcedOutfits": {
+          "type": "TArray<SEntityTemplateReference>",
+          "value": []
+        }
+      }
+    }
+  ],
   "quickEntityVersion": 3.1,
   "rootEntity": "fffffffffffffffe",
   "subType": "brick",

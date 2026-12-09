@@ -1,5 +1,16 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "name": "GhostModeCreator unlocked doors v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"locked\":[{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"003f8e3c176e35fd\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"0e85afde51b776a9\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"16e7c12dd45aea61\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"2d9fdd040e857cda\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"2f60a3087f5ecb9a\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"33ccf174da994535\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"3d588e2693642ecc\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"4462a9ec9e9a9c70\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"51b9825e5eea79ac\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"51ca016d57a4d327\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"5c3b38fae6dad45c\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"5e0acfeab68a4940\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"6ad0c32bf18d3570\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"7c331d495ef42613\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"7ce14cb180324475\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"7de7fa3f93746e14\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"87b0269b8141430c\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"893edd5d0f93c235\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"8951cacf1239bc8e\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"a991fdbf45c30a7b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"af59773a37471662\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"b1afae0d1dfdfc1c\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"b2d9bc05b22123b7\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"bb3a380463b15f8c\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"bcd28b1161160961\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"c735b593a9c3c6dc\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"c8313fa84a4c05ed\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"c8324a51bd3572a9\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"cac8a28e3404d16c\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"d0f5287dbde91cec\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"d4a4e124f8e84691\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"d8bec71f10d9bd6b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"dfc9004c01d4f8e4\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"f1cdfc28f07b3b26\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"f5020af5426b314b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"fabe5be6a3566a87\"}],\"rfid\":[]}"
+    },
+    {
+      "name": "GhostModeCreator no disguise enforcers v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"actors\":[{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"05ab235fa527da49\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"0889020419d47caa\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"12f1f8b87ed48246\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"1869d77802aeebad\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"204130350676ceee\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"2dd0ba9aeec97795\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"3519ab2de476d78d\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"357dcfd47c850e1c\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"41f4c98de3c05d9a\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"480650f5213cf871\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"4998d25f154adad9\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"4f37da7e2565810b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"57fffdc344691b46\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"5c428b1199facb81\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"600e9fc25bac1363\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"701143b99762fb21\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"75aa7a2916d2cc80\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"80f621be9a6fefae\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"830a29a80379919a\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"9210ffd1c6e887dd\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"96b42bef093e8382\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"b758c6c3ac407ba8\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"c0aa1e0a5f94d03b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"ca62e81457d86fa9\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"cd3cfbbfda717991\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"ce364548c88d89cb\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"d1e20bfb42f0855b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"d22213439d2ffd37\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"d484dc3b6ba2b1a2\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"e1b0cd2ec1b0b0c6\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"e29d97431c69ddd9\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"f19409b91df0bf47\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"f74a95d33ba140ba\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype\",\"ref\":\"fe80e4f0b8e90a68\"}]}"
+    }
+  ],
   "entities": {
     "c008a5a483d1d28f": {
       "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
@@ -5760,13 +5771,316 @@
       "parent": null
     }
   },
-  "externalScenes": [],
+  "externalScenes": [
+    "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype"
+  ],
   "extraBlueprintDependencies": [],
   "extraFactoryDependencies": [],
   "overrideDeletes": [],
   "pinConnectionOverrideDeletes": [],
   "pinConnectionOverrides": [],
-  "propertyOverrides": [],
+  "propertyOverrides": [
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "003f8e3c176e35fd"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "0e85afde51b776a9"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "16e7c12dd45aea61"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "2d9fdd040e857cda"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "2f60a3087f5ecb9a"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "33ccf174da994535"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "3d588e2693642ecc"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "4462a9ec9e9a9c70"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "51b9825e5eea79ac"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "51ca016d57a4d327"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "5c3b38fae6dad45c"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "5e0acfeab68a4940"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "6ad0c32bf18d3570"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "7c331d495ef42613"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "7ce14cb180324475"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "7de7fa3f93746e14"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "87b0269b8141430c"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "893edd5d0f93c235"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "8951cacf1239bc8e"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "a991fdbf45c30a7b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "af59773a37471662"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "b1afae0d1dfdfc1c"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "b2d9bc05b22123b7"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "bb3a380463b15f8c"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "bcd28b1161160961"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "c735b593a9c3c6dc"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "c8313fa84a4c05ed"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "c8324a51bd3572a9"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "cac8a28e3404d16c"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "d0f5287dbde91cec"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "d4a4e124f8e84691"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "d8bec71f10d9bd6b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "dfc9004c01d4f8e4"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "f1cdfc28f07b3b26"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "f5020af5426b314b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "fabe5be6a3566a87"
+        }
+      ],
+      "properties": {
+        "m_bIsLocked": {
+          "type": "bool",
+          "value": false
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "05ab235fa527da49"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "0889020419d47caa"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "12f1f8b87ed48246"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "1869d77802aeebad"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "204130350676ceee"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "2dd0ba9aeec97795"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "3519ab2de476d78d"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "357dcfd47c850e1c"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "41f4c98de3c05d9a"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "480650f5213cf871"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "4998d25f154adad9"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "4f37da7e2565810b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "57fffdc344691b46"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "5c428b1199facb81"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "600e9fc25bac1363"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "701143b99762fb21"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "75aa7a2916d2cc80"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "80f621be9a6fefae"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "830a29a80379919a"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "9210ffd1c6e887dd"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "96b42bef093e8382"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "b758c6c3ac407ba8"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "c0aa1e0a5f94d03b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "ca62e81457d86fa9"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "cd3cfbbfda717991"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "ce364548c88d89cb"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "d1e20bfb42f0855b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "d22213439d2ffd37"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "d484dc3b6ba2b1a2"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "e1b0cd2ec1b0b0c6"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "e29d97431c69ddd9"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "f19409b91df0bf47"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "f74a95d33ba140ba"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/rocky/scenario_dugong.brick].pc_entitytype",
+          "ref": "fe80e4f0b8e90a68"
+        }
+      ],
+      "properties": {
+        "m_aEnforcedOutfits": {
+          "type": "TArray<SEntityTemplateReference>",
+          "value": []
+        }
+      }
+    }
+  ],
   "quickEntityVersion": 3.1,
   "rootEntity": "fffffffffffffffe",
   "subType": "brick",

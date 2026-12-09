@@ -1,5 +1,16 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "name": "GhostModeCreator unlocked doors v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"locked\":[{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"2d1fd15ec0bac55a\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"318833a31ffc2176\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"3d260045a09f9645\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"5e2f707b704db74e\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"ca057cfd0da32db1\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"d6145f7c643bb752\"}],\"rfid\":[]}"
+    },
+    {
+      "name": "GhostModeCreator no disguise enforcers v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"actors\":[{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"031d7b88f0c24755\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"04ea9d440f50bf85\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"058a482c7e4698e3\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"0b47e2fa8bbc854b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"17df37169aa35694\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"1a5dfb633caaa5f8\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"1e62ed88aebafcfc\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"2356faebad7a5647\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"2b0b01b46768bb9b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"2ba71f5146bc6a5d\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"2da49bbdc983ed80\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"3179a07c671a6147\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"376e92f2f84432c0\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"3c80a4989aac64a7\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"4211142eba67038f\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"459d652176c9b596\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"49d4b99022adcf39\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"4aadb7a4e20837e2\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"4b0450a3f7eb7687\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"548b682882e499fc\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"5795e0a0f692d1a1\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"59e34c74d5be0b5e\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"5b908ba4ad817f4f\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"5c4b86f28df522bd\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"5dc0ae4f0b18e388\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"5f97cabd14c5c459\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"7e843557c750d6c4\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"8304e873615191a7\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"86cd7a07f8cf99f7\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"8a31e173f48c4e25\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"93fcb6eedd11e9e9\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"9bdc21fb1b9b9f0a\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"a35359da9d1218e7\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"a41e8e1fd137e5b9\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"a4cb6c5cd6103868\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"aa797dd93b86a564\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"ab1ad92291ea5877\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"b0db17a2470b227c\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"b78c2410cdcabcc3\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"b81a9d4f02e13207\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"be0d8f178a694fd1\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"c52a26ba145ea93b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"c7c5193deb8c261d\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"cb93e40b416d8a3c\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"cc2c053a596916c6\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"dad774a5ec8c868b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"e21fc8d22d82590a\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"e7a3e3a4421d03d6\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"e8aca46d9a0ee3cf\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"f38405f415212299\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"f601659c0ee943fc\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"fa92678668aef827\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype\",\"ref\":\"ff2e4c89841cf44f\"}]}"
+    }
+  ],
   "entities": {
     "c005ef1e7c99a6f9": {
       "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
@@ -5143,13 +5154,272 @@
       "parent": null
     }
   },
-  "externalScenes": [],
+  "externalScenes": [
+    "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype"
+  ],
   "extraBlueprintDependencies": [],
   "extraFactoryDependencies": [],
   "overrideDeletes": [],
   "pinConnectionOverrideDeletes": [],
   "pinConnectionOverrides": [],
-  "propertyOverrides": [],
+  "propertyOverrides": [
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "2d1fd15ec0bac55a"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "318833a31ffc2176"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "3d260045a09f9645"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "5e2f707b704db74e"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "ca057cfd0da32db1"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "d6145f7c643bb752"
+        }
+      ],
+      "properties": {
+        "m_bIsLocked": {
+          "type": "bool",
+          "value": false
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "031d7b88f0c24755"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "04ea9d440f50bf85"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "058a482c7e4698e3"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "0b47e2fa8bbc854b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "17df37169aa35694"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "1a5dfb633caaa5f8"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "1e62ed88aebafcfc"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "2356faebad7a5647"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "2b0b01b46768bb9b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "2ba71f5146bc6a5d"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "2da49bbdc983ed80"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "3179a07c671a6147"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "376e92f2f84432c0"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "3c80a4989aac64a7"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "4211142eba67038f"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "459d652176c9b596"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "49d4b99022adcf39"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "4aadb7a4e20837e2"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "4b0450a3f7eb7687"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "548b682882e499fc"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "5795e0a0f692d1a1"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "59e34c74d5be0b5e"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "5b908ba4ad817f4f"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "5c4b86f28df522bd"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "5dc0ae4f0b18e388"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "5f97cabd14c5c459"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "7e843557c750d6c4"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "8304e873615191a7"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "86cd7a07f8cf99f7"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "8a31e173f48c4e25"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "93fcb6eedd11e9e9"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "9bdc21fb1b9b9f0a"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "a35359da9d1218e7"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "a41e8e1fd137e5b9"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "a4cb6c5cd6103868"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "aa797dd93b86a564"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "ab1ad92291ea5877"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "b0db17a2470b227c"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "b78c2410cdcabcc3"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "b81a9d4f02e13207"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "be0d8f178a694fd1"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "c52a26ba145ea93b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "c7c5193deb8c261d"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "cb93e40b416d8a3c"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "cc2c053a596916c6"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "dad774a5ec8c868b"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "e21fc8d22d82590a"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "e7a3e3a4421d03d6"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "e8aca46d9a0ee3cf"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "f38405f415212299"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "f601659c0ee943fc"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "fa92678668aef827"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/ancestral/scenario_bulldog.brick].pc_entitytype",
+          "ref": "ff2e4c89841cf44f"
+        }
+      ],
+      "properties": {
+        "m_aEnforcedOutfits": {
+          "type": "TArray<SEntityTemplateReference>",
+          "value": []
+        }
+      }
+    }
+  ],
   "quickEntityVersion": 3.1,
   "rootEntity": "fffffffffffffffe",
   "subType": "brick",

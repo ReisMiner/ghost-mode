@@ -8,7 +8,7 @@
     {
       "name": "GhostModeCreator bodyguard enforcers v1",
       "parent": "fffffffffffffffe",
-      "text": "{\"group\":\"e49ad074ba3654a6\",\"professions\":{\"prof_agent47\":\"ebae42abe4a9d923\",\"prof_global_worker\":\"ecdc9cf4102a9f97\",\"prof_hokkaido_civilian_patient\":\"ece34e03fe6e76c9\",\"prof_knight\":\"ed710ac9da73c295\",\"prof_lucasgrey\":\"e67bddc6e0b3ac79\",\"prof_mumbai\":\"ea6407926a0a3b89\",\"prof_mumbai_guard\":\"e75e02197b45715d\",\"prof_mumbai_guard_bollywoodbodyguard\":\"e9697174fe0eb2fe\",\"prof_mumbai_guard_elitethug\":\"e792995f60f25ed2\",\"prof_mumbai_guard_localsecurity\":\"e9d8b31daae22474\",\"prof_mumbai_guard_queensbodyguard\":\"ec111aeeb9edaaf2\",\"prof_mumbai_guard_queensguard\":\"e77d31dfe0d5daa3\",\"prof_mumbai_guard_thug\":\"ea4d7bb5371ff400\",\"prof_mumbai_unique\":\"ed1b14d3d30bea81\",\"prof_mumbai_unique_artist\":\"ec3170798f882de9\",\"prof_mumbai_unique_barber\":\"e8f243d4a585f3d0\",\"prof_mumbai_unique_cricketinstructor\":\"e97062541b38c3f2\",\"prof_mumbai_unique_fakemaelstrom\":\"e5a140aceb5ccf29\",\"prof_mumbai_unique_highprofiledj\":\"ebebdf764fa1c676\",\"prof_mumbai_unique_kashmirian\":\"e00913a92761ff2c\",\"prof_mumbai_unique_laundryforeman\":\"e647c90ca369ba0f\",\"prof_mumbai_unique_leadactor\":\"ebb85ee70f999348\",\"prof_mumbai_unique_metalworkshopforeman\":\"e8a03c62f3b29138\",\"prof_mumbai_unique_moviedirector\":\"ecf32c2f96a91054\",\"prof_mumbai_unique_tailor\":\"ef5709028b29a563\",\"prof_mumbai_unique_vanyasadviser\":\"ec2ed24ca443b2a4\",\"prof_mumbai_worker\":\"e9d092f9b1a736f8\",\"prof_mumbai_worker_bollywoodcrew\":\"e2153dce229880ca\",\"prof_mumbai_worker_dabbawalla\":\"e640cc4c645a5c56\",\"prof_mumbai_worker_dancer\":\"e43f15e8a20b7dea\",\"prof_mumbai_worker_metalworker\":\"e09efe0676fdcdc4\",\"prof_mumbai_worker_textileworker\":\"e85d685741adc111\",\"prof_mumbai_worker_vanyaservant\":\"e64ce430535e0fd4\",\"prof_opulent_unique_pirate\":\"e07acdb63303ef0f\",\"prof_paris_unique_santa\":\"ea8353ba2c41b593\",\"prof_sniper\":\"eeacbc9dbbbd4ee4\",\"prof_stone\":\"ea64096f34a4b6d3\"}}"
+      "text": "{\"off\":true}"
     },
     {
       "name": "GhostModeCreator routine v1",
@@ -179,12 +179,6 @@
         }
       }
     },
-    "e00913a92761ff2c": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique_kashmirian.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique_kashmirian.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_unique_kashmirian",
-      "parent": "e49ad074ba3654a6"
-    },
     "e019db05909a5cb1": {
       "blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
       "factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
@@ -198,48 +192,6 @@
         "m_OutfitRepositoryID": {
           "type": "ZGuid",
           "value": "d814a076-f97e-41b2-9dd6-670aefed867c"
-        },
-        "m_aEnforcedOutfits": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "ebae42abe4a9d923",
-            "ecdc9cf4102a9f97",
-            "ece34e03fe6e76c9",
-            "ed710ac9da73c295",
-            "e67bddc6e0b3ac79",
-            "ea6407926a0a3b89",
-            "e75e02197b45715d",
-            "e9697174fe0eb2fe",
-            "e792995f60f25ed2",
-            "e9d8b31daae22474",
-            "ec111aeeb9edaaf2",
-            "e77d31dfe0d5daa3",
-            "ea4d7bb5371ff400",
-            "ed1b14d3d30bea81",
-            "ec3170798f882de9",
-            "e8f243d4a585f3d0",
-            "e97062541b38c3f2",
-            "e5a140aceb5ccf29",
-            "ebebdf764fa1c676",
-            "e00913a92761ff2c",
-            "e647c90ca369ba0f",
-            "ebb85ee70f999348",
-            "e8a03c62f3b29138",
-            "ecf32c2f96a91054",
-            "ef5709028b29a563",
-            "ec2ed24ca443b2a4",
-            "e9d092f9b1a736f8",
-            "e2153dce229880ca",
-            "e640cc4c645a5c56",
-            "e43f15e8a20b7dea",
-            "e09efe0676fdcdc4",
-            "e85d685741adc111",
-            "e64ce430535e0fd4",
-            "e07acdb63303ef0f",
-            "ea8353ba2c41b593",
-            "eeacbc9dbbbd4ee4",
-            "ea64096f34a4b6d3"
-          ]
         },
         "m_bStartEnabled": {
           "type": "bool",
@@ -983,12 +935,6 @@
         ]
       }
     },
-    "e07acdb63303ef0f": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_opulent_unique_pirate.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_opulent_unique_pirate.entitytemplate].pc_entitytype",
-      "name": "prof_opulent_unique_pirate",
-      "parent": "e49ad074ba3654a6"
-    },
     "e07f32129f39be20": {
       "blueprint": "[modules:/zactorpickereffectdrama.class].pc_entityblueprint",
       "factory": "[modules:/zactorpickereffectdrama.class].pc_entitytype",
@@ -1115,12 +1061,6 @@
           "value": "e1666fb75b6a9dbf"
         }
       }
-    },
-    "e09efe0676fdcdc4": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_worker_metalworker.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_worker_metalworker.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_worker_metalworker",
-      "parent": "e49ad074ba3654a6"
     },
     "e0a8665fe88f61ae": {
       "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
@@ -3219,48 +3159,6 @@
           "type": "ZGuid",
           "value": "d814a076-f97e-41b2-9dd6-670aefed867c"
         },
-        "m_aEnforcedOutfits": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "ebae42abe4a9d923",
-            "ecdc9cf4102a9f97",
-            "ece34e03fe6e76c9",
-            "ed710ac9da73c295",
-            "e67bddc6e0b3ac79",
-            "ea6407926a0a3b89",
-            "e75e02197b45715d",
-            "e9697174fe0eb2fe",
-            "e792995f60f25ed2",
-            "e9d8b31daae22474",
-            "ec111aeeb9edaaf2",
-            "e77d31dfe0d5daa3",
-            "ea4d7bb5371ff400",
-            "ed1b14d3d30bea81",
-            "ec3170798f882de9",
-            "e8f243d4a585f3d0",
-            "e97062541b38c3f2",
-            "e5a140aceb5ccf29",
-            "ebebdf764fa1c676",
-            "e00913a92761ff2c",
-            "e647c90ca369ba0f",
-            "ebb85ee70f999348",
-            "e8a03c62f3b29138",
-            "ecf32c2f96a91054",
-            "ef5709028b29a563",
-            "ec2ed24ca443b2a4",
-            "e9d092f9b1a736f8",
-            "e2153dce229880ca",
-            "e640cc4c645a5c56",
-            "e43f15e8a20b7dea",
-            "e09efe0676fdcdc4",
-            "e85d685741adc111",
-            "e64ce430535e0fd4",
-            "e07acdb63303ef0f",
-            "ea8353ba2c41b593",
-            "eeacbc9dbbbd4ee4",
-            "ea64096f34a4b6d3"
-          ]
-        },
         "m_bStartEnabled": {
           "type": "bool",
           "value": false
@@ -3607,48 +3505,6 @@
           "type": "ZGuid",
           "value": "d814a076-f97e-41b2-9dd6-670aefed867c"
         },
-        "m_aEnforcedOutfits": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "ebae42abe4a9d923",
-            "ecdc9cf4102a9f97",
-            "ece34e03fe6e76c9",
-            "ed710ac9da73c295",
-            "e67bddc6e0b3ac79",
-            "ea6407926a0a3b89",
-            "e75e02197b45715d",
-            "e9697174fe0eb2fe",
-            "e792995f60f25ed2",
-            "e9d8b31daae22474",
-            "ec111aeeb9edaaf2",
-            "e77d31dfe0d5daa3",
-            "ea4d7bb5371ff400",
-            "ed1b14d3d30bea81",
-            "ec3170798f882de9",
-            "e8f243d4a585f3d0",
-            "e97062541b38c3f2",
-            "e5a140aceb5ccf29",
-            "ebebdf764fa1c676",
-            "e00913a92761ff2c",
-            "e647c90ca369ba0f",
-            "ebb85ee70f999348",
-            "e8a03c62f3b29138",
-            "ecf32c2f96a91054",
-            "ef5709028b29a563",
-            "ec2ed24ca443b2a4",
-            "e9d092f9b1a736f8",
-            "e2153dce229880ca",
-            "e640cc4c645a5c56",
-            "e43f15e8a20b7dea",
-            "e09efe0676fdcdc4",
-            "e85d685741adc111",
-            "e64ce430535e0fd4",
-            "e07acdb63303ef0f",
-            "ea8353ba2c41b593",
-            "eeacbc9dbbbd4ee4",
-            "ea64096f34a4b6d3"
-          ]
-        },
         "m_bStartEnabled": {
           "type": "bool",
           "value": false
@@ -3779,12 +3635,6 @@
         }
       }
     },
-    "e2153dce229880ca": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_worker_bollywoodcrew.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_worker_bollywoodcrew.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_worker_bollywoodcrew",
-      "parent": "e49ad074ba3654a6"
-    },
     "e21931f5bef3de7b": {
       "blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_look_binoculars.entitytemplate].pc_entityblueprint",
       "events": {
@@ -3878,48 +3728,6 @@
         "m_OutfitRepositoryID": {
           "type": "ZGuid",
           "value": "d814a076-f97e-41b2-9dd6-670aefed867c"
-        },
-        "m_aEnforcedOutfits": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "ebae42abe4a9d923",
-            "ecdc9cf4102a9f97",
-            "ece34e03fe6e76c9",
-            "ed710ac9da73c295",
-            "e67bddc6e0b3ac79",
-            "ea6407926a0a3b89",
-            "e75e02197b45715d",
-            "e9697174fe0eb2fe",
-            "e792995f60f25ed2",
-            "e9d8b31daae22474",
-            "ec111aeeb9edaaf2",
-            "e77d31dfe0d5daa3",
-            "ea4d7bb5371ff400",
-            "ed1b14d3d30bea81",
-            "ec3170798f882de9",
-            "e8f243d4a585f3d0",
-            "e97062541b38c3f2",
-            "e5a140aceb5ccf29",
-            "ebebdf764fa1c676",
-            "e00913a92761ff2c",
-            "e647c90ca369ba0f",
-            "ebb85ee70f999348",
-            "e8a03c62f3b29138",
-            "ecf32c2f96a91054",
-            "ef5709028b29a563",
-            "ec2ed24ca443b2a4",
-            "e9d092f9b1a736f8",
-            "e2153dce229880ca",
-            "e640cc4c645a5c56",
-            "e43f15e8a20b7dea",
-            "e09efe0676fdcdc4",
-            "e85d685741adc111",
-            "e64ce430535e0fd4",
-            "e07acdb63303ef0f",
-            "ea8353ba2c41b593",
-            "eeacbc9dbbbd4ee4",
-            "ea64096f34a4b6d3"
-          ]
         },
         "m_bStartEnabled": {
           "type": "bool",
@@ -7611,12 +7419,6 @@
         }
       }
     },
-    "e43f15e8a20b7dea": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_worker_dancer.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_worker_dancer.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_worker_dancer",
-      "parent": "e49ad074ba3654a6"
-    },
     "e43fed765fb2c11e": {
       "blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_gardener_stand_hedge_shear.entitytemplate].pc_entityblueprint",
       "events": {
@@ -8295,12 +8097,6 @@
           "value": "ee1b995786f5907b"
         }
       }
-    },
-    "e49ad074ba3654a6": {
-      "blueprint": "[modules:/zentity.class].pc_entityblueprint",
-      "factory": "[modules:/zentity.class].pc_entitytype",
-      "name": "CrossGhost bodyguard enforcement (every disguise)",
-      "parent": "fffffffffffffffe"
     },
     "e49adcdf3c84a5a7": {
       "blueprint": "[modules:/zactorproxyentity.class].pc_entityblueprint",
@@ -9106,48 +8902,6 @@
         "m_OutfitRepositoryID": {
           "type": "ZGuid",
           "value": "d814a076-f97e-41b2-9dd6-670aefed867c"
-        },
-        "m_aEnforcedOutfits": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "ebae42abe4a9d923",
-            "ecdc9cf4102a9f97",
-            "ece34e03fe6e76c9",
-            "ed710ac9da73c295",
-            "e67bddc6e0b3ac79",
-            "ea6407926a0a3b89",
-            "e75e02197b45715d",
-            "e9697174fe0eb2fe",
-            "e792995f60f25ed2",
-            "e9d8b31daae22474",
-            "ec111aeeb9edaaf2",
-            "e77d31dfe0d5daa3",
-            "ea4d7bb5371ff400",
-            "ed1b14d3d30bea81",
-            "ec3170798f882de9",
-            "e8f243d4a585f3d0",
-            "e97062541b38c3f2",
-            "e5a140aceb5ccf29",
-            "ebebdf764fa1c676",
-            "e00913a92761ff2c",
-            "e647c90ca369ba0f",
-            "ebb85ee70f999348",
-            "e8a03c62f3b29138",
-            "ecf32c2f96a91054",
-            "ef5709028b29a563",
-            "ec2ed24ca443b2a4",
-            "e9d092f9b1a736f8",
-            "e2153dce229880ca",
-            "e640cc4c645a5c56",
-            "e43f15e8a20b7dea",
-            "e09efe0676fdcdc4",
-            "e85d685741adc111",
-            "e64ce430535e0fd4",
-            "e07acdb63303ef0f",
-            "ea8353ba2c41b593",
-            "eeacbc9dbbbd4ee4",
-            "ea64096f34a4b6d3"
-          ]
         },
         "m_bStartEnabled": {
           "type": "bool",
@@ -10263,48 +10017,6 @@
           "type": "ZGuid",
           "value": "d814a076-f97e-41b2-9dd6-670aefed867c"
         },
-        "m_aEnforcedOutfits": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "ebae42abe4a9d923",
-            "ecdc9cf4102a9f97",
-            "ece34e03fe6e76c9",
-            "ed710ac9da73c295",
-            "e67bddc6e0b3ac79",
-            "ea6407926a0a3b89",
-            "e75e02197b45715d",
-            "e9697174fe0eb2fe",
-            "e792995f60f25ed2",
-            "e9d8b31daae22474",
-            "ec111aeeb9edaaf2",
-            "e77d31dfe0d5daa3",
-            "ea4d7bb5371ff400",
-            "ed1b14d3d30bea81",
-            "ec3170798f882de9",
-            "e8f243d4a585f3d0",
-            "e97062541b38c3f2",
-            "e5a140aceb5ccf29",
-            "ebebdf764fa1c676",
-            "e00913a92761ff2c",
-            "e647c90ca369ba0f",
-            "ebb85ee70f999348",
-            "e8a03c62f3b29138",
-            "ecf32c2f96a91054",
-            "ef5709028b29a563",
-            "ec2ed24ca443b2a4",
-            "e9d092f9b1a736f8",
-            "e2153dce229880ca",
-            "e640cc4c645a5c56",
-            "e43f15e8a20b7dea",
-            "e09efe0676fdcdc4",
-            "e85d685741adc111",
-            "e64ce430535e0fd4",
-            "e07acdb63303ef0f",
-            "ea8353ba2c41b593",
-            "eeacbc9dbbbd4ee4",
-            "ea64096f34a4b6d3"
-          ]
-        },
         "m_bStartEnabled": {
           "type": "bool",
           "value": false
@@ -10493,12 +10205,6 @@
           }
         }
       }
-    },
-    "e5a140aceb5ccf29": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique_fakemaelstrom.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique_fakemaelstrom.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_unique_fakemaelstrom",
-      "parent": "e49ad074ba3654a6"
     },
     "e5a5f3a8105dd52b": {
       "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
@@ -11320,12 +11026,6 @@
         }
       }
     },
-    "e640cc4c645a5c56": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_worker_dabbawalla.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_worker_dabbawalla.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_worker_dabbawalla",
-      "parent": "e49ad074ba3654a6"
-    },
     "e6440ea5d94f1f3c": {
       "blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
       "factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
@@ -11368,12 +11068,6 @@
         }
       }
     },
-    "e647c90ca369ba0f": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique_laundryforeman.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique_laundryforeman.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_unique_laundryforeman",
-      "parent": "e49ad074ba3654a6"
-    },
     "e648f7d474ac4485": {
       "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
       "events": {
@@ -11392,12 +11086,6 @@
           "value": "ee2e4effcda23c69"
         }
       }
-    },
-    "e64ce430535e0fd4": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_worker_vanyaservant.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_worker_vanyaservant.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_worker_vanyaservant",
-      "parent": "e49ad074ba3654a6"
     },
     "e64e3fe9e1d51589": {
       "blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_rail_lean.entitytemplate].pc_entityblueprint",
@@ -11748,12 +11436,6 @@
           "value": false
         }
       }
-    },
-    "e67bddc6e0b3ac79": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_lucasgrey.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_lucasgrey.entitytemplate].pc_entitytype",
-      "name": "prof_lucasgrey",
-      "parent": "e49ad074ba3654a6"
     },
     "e6800d6261c53334": {
       "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_proxy.entitytemplate].pc_entityblueprint",
@@ -13642,12 +13324,6 @@
         ]
       }
     },
-    "e75e02197b45715d": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_guard.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_guard.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_guard",
-      "parent": "e49ad074ba3654a6"
-    },
     "e768bf090dfe0159": {
       "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
       "events": {
@@ -13730,12 +13406,6 @@
         }
       }
     },
-    "e77d31dfe0d5daa3": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_guard_queensguard.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_guard_queensguard.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_guard_queensguard",
-      "parent": "e49ad074ba3654a6"
-    },
     "e77eba1ff39b1636": {
       "blueprint": "[assembly:/_pro/design/templates/ld design assets/ld_helpers_hokkaido.template?/ld_intermediatescreenplay.entitytemplate].pc_entityblueprint",
       "events": {
@@ -13806,12 +13476,6 @@
           }
         }
       }
-    },
-    "e792995f60f25ed2": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_guard_elitethug.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_guard_elitethug.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_guard_elitethug",
-      "parent": "e49ad074ba3654a6"
     },
     "e796b18cf5d9a8ad": {
       "blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
@@ -14158,48 +13822,6 @@
         "m_OutfitRepositoryID": {
           "type": "ZGuid",
           "value": "d814a076-f97e-41b2-9dd6-670aefed867c"
-        },
-        "m_aEnforcedOutfits": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "ebae42abe4a9d923",
-            "ecdc9cf4102a9f97",
-            "ece34e03fe6e76c9",
-            "ed710ac9da73c295",
-            "e67bddc6e0b3ac79",
-            "ea6407926a0a3b89",
-            "e75e02197b45715d",
-            "e9697174fe0eb2fe",
-            "e792995f60f25ed2",
-            "e9d8b31daae22474",
-            "ec111aeeb9edaaf2",
-            "e77d31dfe0d5daa3",
-            "ea4d7bb5371ff400",
-            "ed1b14d3d30bea81",
-            "ec3170798f882de9",
-            "e8f243d4a585f3d0",
-            "e97062541b38c3f2",
-            "e5a140aceb5ccf29",
-            "ebebdf764fa1c676",
-            "e00913a92761ff2c",
-            "e647c90ca369ba0f",
-            "ebb85ee70f999348",
-            "e8a03c62f3b29138",
-            "ecf32c2f96a91054",
-            "ef5709028b29a563",
-            "ec2ed24ca443b2a4",
-            "e9d092f9b1a736f8",
-            "e2153dce229880ca",
-            "e640cc4c645a5c56",
-            "e43f15e8a20b7dea",
-            "e09efe0676fdcdc4",
-            "e85d685741adc111",
-            "e64ce430535e0fd4",
-            "e07acdb63303ef0f",
-            "ea8353ba2c41b593",
-            "eeacbc9dbbbd4ee4",
-            "ea64096f34a4b6d3"
-          ]
         },
         "m_bStartEnabled": {
           "type": "bool",
@@ -15383,12 +15005,6 @@
         }
       }
     },
-    "e85d685741adc111": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_worker_textileworker.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_worker_textileworker.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_worker_textileworker",
-      "parent": "e49ad074ba3654a6"
-    },
     "e85fb3f8dc906889": {
       "blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
       "factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
@@ -15920,12 +15536,6 @@
         }
       }
     },
-    "e8a03c62f3b29138": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique_metalworkshopforeman.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique_metalworkshopforeman.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_unique_metalworkshopforeman",
-      "parent": "e49ad074ba3654a6"
-    },
     "e8a2063a8f414d65": {
       "blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_look_left_right.entitytemplate].pc_entityblueprint",
       "events": {
@@ -16453,12 +16063,6 @@
           "value": "e1f9c378df55ade3"
         }
       }
-    },
-    "e8f243d4a585f3d0": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique_barber.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique_barber.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_unique_barber",
-      "parent": "e49ad074ba3654a6"
     },
     "e8f68cb7c0058105": {
       "blueprint": "[modules:/zactoralivecondition.class].pc_entityblueprint",
@@ -17414,12 +17018,6 @@
         }
       }
     },
-    "e9697174fe0eb2fe": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_guard_bollywoodbodyguard.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_guard_bollywoodbodyguard.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_guard_bollywoodbodyguard",
-      "parent": "e49ad074ba3654a6"
-    },
     "e96b69b1931f70b0": {
       "blueprint": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entityblueprint",
       "factory": "[assembly:/templates/gameplay/ai2/actors.template?/npcactor.entitytemplate].pc_entitytype",
@@ -17433,48 +17031,6 @@
         "m_OutfitRepositoryID": {
           "type": "ZGuid",
           "value": "d814a076-f97e-41b2-9dd6-670aefed867c"
-        },
-        "m_aEnforcedOutfits": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "ebae42abe4a9d923",
-            "ecdc9cf4102a9f97",
-            "ece34e03fe6e76c9",
-            "ed710ac9da73c295",
-            "e67bddc6e0b3ac79",
-            "ea6407926a0a3b89",
-            "e75e02197b45715d",
-            "e9697174fe0eb2fe",
-            "e792995f60f25ed2",
-            "e9d8b31daae22474",
-            "ec111aeeb9edaaf2",
-            "e77d31dfe0d5daa3",
-            "ea4d7bb5371ff400",
-            "ed1b14d3d30bea81",
-            "ec3170798f882de9",
-            "e8f243d4a585f3d0",
-            "e97062541b38c3f2",
-            "e5a140aceb5ccf29",
-            "ebebdf764fa1c676",
-            "e00913a92761ff2c",
-            "e647c90ca369ba0f",
-            "ebb85ee70f999348",
-            "e8a03c62f3b29138",
-            "ecf32c2f96a91054",
-            "ef5709028b29a563",
-            "ec2ed24ca443b2a4",
-            "e9d092f9b1a736f8",
-            "e2153dce229880ca",
-            "e640cc4c645a5c56",
-            "e43f15e8a20b7dea",
-            "e09efe0676fdcdc4",
-            "e85d685741adc111",
-            "e64ce430535e0fd4",
-            "e07acdb63303ef0f",
-            "ea8353ba2c41b593",
-            "eeacbc9dbbbd4ee4",
-            "ea64096f34a4b6d3"
-          ]
         },
         "m_bStartEnabled": {
           "type": "bool",
@@ -17565,12 +17121,6 @@
           }
         }
       }
-    },
-    "e97062541b38c3f2": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique_cricketinstructor.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique_cricketinstructor.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_unique_cricketinstructor",
-      "parent": "e49ad074ba3654a6"
     },
     "e97331e9218612dd": {
       "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
@@ -17684,48 +17234,6 @@
         "m_OutfitRepositoryID": {
           "type": "ZGuid",
           "value": "d814a076-f97e-41b2-9dd6-670aefed867c"
-        },
-        "m_aEnforcedOutfits": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "ebae42abe4a9d923",
-            "ecdc9cf4102a9f97",
-            "ece34e03fe6e76c9",
-            "ed710ac9da73c295",
-            "e67bddc6e0b3ac79",
-            "ea6407926a0a3b89",
-            "e75e02197b45715d",
-            "e9697174fe0eb2fe",
-            "e792995f60f25ed2",
-            "e9d8b31daae22474",
-            "ec111aeeb9edaaf2",
-            "e77d31dfe0d5daa3",
-            "ea4d7bb5371ff400",
-            "ed1b14d3d30bea81",
-            "ec3170798f882de9",
-            "e8f243d4a585f3d0",
-            "e97062541b38c3f2",
-            "e5a140aceb5ccf29",
-            "ebebdf764fa1c676",
-            "e00913a92761ff2c",
-            "e647c90ca369ba0f",
-            "ebb85ee70f999348",
-            "e8a03c62f3b29138",
-            "ecf32c2f96a91054",
-            "ef5709028b29a563",
-            "ec2ed24ca443b2a4",
-            "e9d092f9b1a736f8",
-            "e2153dce229880ca",
-            "e640cc4c645a5c56",
-            "e43f15e8a20b7dea",
-            "e09efe0676fdcdc4",
-            "e85d685741adc111",
-            "e64ce430535e0fd4",
-            "e07acdb63303ef0f",
-            "ea8353ba2c41b593",
-            "eeacbc9dbbbd4ee4",
-            "ea64096f34a4b6d3"
-          ]
         },
         "m_bStartEnabled": {
           "type": "bool",
@@ -18095,12 +17603,6 @@
         ]
       }
     },
-    "e9d092f9b1a736f8": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_worker.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_worker.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_worker",
-      "parent": "e49ad074ba3654a6"
-    },
     "e9d4d09e2a6ca886": {
       "blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
       "factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
@@ -18202,12 +17704,6 @@
           "value": "ed153d56329e8261"
         }
       }
-    },
-    "e9d8b31daae22474": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_guard_localsecurity.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_guard_localsecurity.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_guard_localsecurity",
-      "parent": "e49ad074ba3654a6"
     },
     "e9e888d12bec559b": {
       "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
@@ -18704,12 +18200,6 @@
         }
       }
     },
-    "ea4d7bb5371ff400": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_guard_thug.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_guard_thug.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_guard_thug",
-      "parent": "e49ad074ba3654a6"
-    },
     "ea5639f2d160fee5": {
       "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
       "events": {
@@ -18902,18 +18392,6 @@
           "value": "e92bd6c8cf812781"
         }
       }
-    },
-    "ea6407926a0a3b89": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai",
-      "parent": "e49ad074ba3654a6"
-    },
-    "ea64096f34a4b6d3": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_stone.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_stone.entitytemplate].pc_entitytype",
-      "name": "prof_stone",
-      "parent": "e49ad074ba3654a6"
     },
     "ea6bbec90a7ea8ae": {
       "blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
@@ -19117,12 +18595,6 @@
           "value": "ed4db00f3846efd2"
         }
       }
-    },
-    "ea8353ba2c41b593": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_paris_unique_santa.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_paris_unique_santa.entitytemplate].pc_entitytype",
-      "name": "prof_paris_unique_santa",
-      "parent": "e49ad074ba3654a6"
     },
     "ea88519b9d1250a5": {
       "blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entityblueprint",
@@ -20205,48 +19677,6 @@
           "type": "ZGuid",
           "value": "d814a076-f97e-41b2-9dd6-670aefed867c"
         },
-        "m_aEnforcedOutfits": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "ebae42abe4a9d923",
-            "ecdc9cf4102a9f97",
-            "ece34e03fe6e76c9",
-            "ed710ac9da73c295",
-            "e67bddc6e0b3ac79",
-            "ea6407926a0a3b89",
-            "e75e02197b45715d",
-            "e9697174fe0eb2fe",
-            "e792995f60f25ed2",
-            "e9d8b31daae22474",
-            "ec111aeeb9edaaf2",
-            "e77d31dfe0d5daa3",
-            "ea4d7bb5371ff400",
-            "ed1b14d3d30bea81",
-            "ec3170798f882de9",
-            "e8f243d4a585f3d0",
-            "e97062541b38c3f2",
-            "e5a140aceb5ccf29",
-            "ebebdf764fa1c676",
-            "e00913a92761ff2c",
-            "e647c90ca369ba0f",
-            "ebb85ee70f999348",
-            "e8a03c62f3b29138",
-            "ecf32c2f96a91054",
-            "ef5709028b29a563",
-            "ec2ed24ca443b2a4",
-            "e9d092f9b1a736f8",
-            "e2153dce229880ca",
-            "e640cc4c645a5c56",
-            "e43f15e8a20b7dea",
-            "e09efe0676fdcdc4",
-            "e85d685741adc111",
-            "e64ce430535e0fd4",
-            "e07acdb63303ef0f",
-            "ea8353ba2c41b593",
-            "eeacbc9dbbbd4ee4",
-            "ea64096f34a4b6d3"
-          ]
-        },
         "m_bStartEnabled": {
           "type": "bool",
           "value": false
@@ -20723,48 +20153,6 @@
         "m_OutfitRepositoryID": {
           "type": "ZGuid",
           "value": "d814a076-f97e-41b2-9dd6-670aefed867c"
-        },
-        "m_aEnforcedOutfits": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "ebae42abe4a9d923",
-            "ecdc9cf4102a9f97",
-            "ece34e03fe6e76c9",
-            "ed710ac9da73c295",
-            "e67bddc6e0b3ac79",
-            "ea6407926a0a3b89",
-            "e75e02197b45715d",
-            "e9697174fe0eb2fe",
-            "e792995f60f25ed2",
-            "e9d8b31daae22474",
-            "ec111aeeb9edaaf2",
-            "e77d31dfe0d5daa3",
-            "ea4d7bb5371ff400",
-            "ed1b14d3d30bea81",
-            "ec3170798f882de9",
-            "e8f243d4a585f3d0",
-            "e97062541b38c3f2",
-            "e5a140aceb5ccf29",
-            "ebebdf764fa1c676",
-            "e00913a92761ff2c",
-            "e647c90ca369ba0f",
-            "ebb85ee70f999348",
-            "e8a03c62f3b29138",
-            "ecf32c2f96a91054",
-            "ef5709028b29a563",
-            "ec2ed24ca443b2a4",
-            "e9d092f9b1a736f8",
-            "e2153dce229880ca",
-            "e640cc4c645a5c56",
-            "e43f15e8a20b7dea",
-            "e09efe0676fdcdc4",
-            "e85d685741adc111",
-            "e64ce430535e0fd4",
-            "e07acdb63303ef0f",
-            "ea8353ba2c41b593",
-            "eeacbc9dbbbd4ee4",
-            "ea64096f34a4b6d3"
-          ]
         },
         "m_bStartEnabled": {
           "type": "bool",
@@ -21702,12 +21090,6 @@
         }
       }
     },
-    "ebae42abe4a9d923": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_agent47.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_agent47.entitytemplate].pc_entitytype",
-      "name": "prof_agent47",
-      "parent": "e49ad074ba3654a6"
-    },
     "ebb1280d2ecb25ff": {
       "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
       "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
@@ -21791,12 +21173,6 @@
           "fffffffffffffffe"
         ]
       }
-    },
-    "ebb85ee70f999348": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique_leadactor.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique_leadactor.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_unique_leadactor",
-      "parent": "e49ad074ba3654a6"
     },
     "ebc1126ffa088f19": {
       "blueprint": "[modules:/zactorpickereffectdrama.class].pc_entityblueprint",
@@ -22062,12 +21438,6 @@
         }
       }
     },
-    "ebebdf764fa1c676": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique_highprofiledj.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique_highprofiledj.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_unique_highprofiledj",
-      "parent": "e49ad074ba3654a6"
-    },
     "ebed792a14b5db47": {
       "blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
       "factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
@@ -22331,12 +21701,6 @@
           }
         }
       }
-    },
-    "ec111aeeb9edaaf2": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_guard_queensbodyguard.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_guard_queensbodyguard.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_guard_queensbodyguard",
-      "parent": "e49ad074ba3654a6"
     },
     "ec11c16514a3262f": {
       "blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_look_binoculars.entitytemplate].pc_entityblueprint",
@@ -22618,12 +21982,6 @@
         }
       }
     },
-    "ec2ed24ca443b2a4": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique_vanyasadviser.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique_vanyasadviser.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_unique_vanyasadviser",
-      "parent": "e49ad074ba3654a6"
-    },
     "ec301f52b87cdc07": {
       "blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_sweep_floor.entitytemplate].pc_entityblueprint",
       "events": {
@@ -22667,12 +22025,6 @@
           "value": "ee1b995786f5907b"
         }
       }
-    },
-    "ec3170798f882de9": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique_artist.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique_artist.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_unique_artist",
-      "parent": "e49ad074ba3654a6"
     },
     "ec418b8e1464b127": {
       "blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/mr_stand_search_keys_ground.entitytemplate].pc_entityblueprint",
@@ -23395,18 +22747,6 @@
         }
       }
     },
-    "ecdc9cf4102a9f97": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_global_worker.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_global_worker.entitytemplate].pc_entitytype",
-      "name": "prof_global_worker",
-      "parent": "e49ad074ba3654a6"
-    },
-    "ece34e03fe6e76c9": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_hokkaido_civilian_patient.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_hokkaido_civilian_patient.entitytemplate].pc_entitytype",
-      "name": "prof_hokkaido_civilian_patient",
-      "parent": "e49ad074ba3654a6"
-    },
     "ecf1fa19aee399e2": {
       "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
       "factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
@@ -23433,12 +22773,6 @@
           }
         ]
       }
-    },
-    "ecf32c2f96a91054": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique_moviedirector.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique_moviedirector.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_unique_moviedirector",
-      "parent": "e49ad074ba3654a6"
     },
     "ed017479b2f1d427": {
       "blueprint": "[modules:/zactorpickereffectdrama.class].pc_entityblueprint",
@@ -23637,12 +22971,6 @@
           "value": "e1666fb75b6a9dbf"
         }
       }
-    },
-    "ed1b14d3d30bea81": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_unique",
-      "parent": "e49ad074ba3654a6"
     },
     "ed1ea507cd46207d": {
       "blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_armscrossed.entitytemplate].pc_entityblueprint",
@@ -24100,12 +23428,6 @@
           "value": "eebcd6878410c92c"
         }
       }
-    },
-    "ed710ac9da73c295": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_knight.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_knight.entitytemplate].pc_entitytype",
-      "name": "prof_knight",
-      "parent": "e49ad074ba3654a6"
     },
     "ed7c2b8e520bfb4b": {
       "blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
@@ -26357,12 +25679,6 @@
         }
       }
     },
-    "eeacbc9dbbbd4ee4": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_sniper.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_sniper.entitytemplate].pc_entitytype",
-      "name": "prof_sniper",
-      "parent": "e49ad074ba3654a6"
-    },
     "eeae7e4100d5e9cf": {
       "blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
       "factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
@@ -26770,48 +26086,6 @@
         "m_OutfitRepositoryID": {
           "type": "ZGuid",
           "value": "d814a076-f97e-41b2-9dd6-670aefed867c"
-        },
-        "m_aEnforcedOutfits": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "ebae42abe4a9d923",
-            "ecdc9cf4102a9f97",
-            "ece34e03fe6e76c9",
-            "ed710ac9da73c295",
-            "e67bddc6e0b3ac79",
-            "ea6407926a0a3b89",
-            "e75e02197b45715d",
-            "e9697174fe0eb2fe",
-            "e792995f60f25ed2",
-            "e9d8b31daae22474",
-            "ec111aeeb9edaaf2",
-            "e77d31dfe0d5daa3",
-            "ea4d7bb5371ff400",
-            "ed1b14d3d30bea81",
-            "ec3170798f882de9",
-            "e8f243d4a585f3d0",
-            "e97062541b38c3f2",
-            "e5a140aceb5ccf29",
-            "ebebdf764fa1c676",
-            "e00913a92761ff2c",
-            "e647c90ca369ba0f",
-            "ebb85ee70f999348",
-            "e8a03c62f3b29138",
-            "ecf32c2f96a91054",
-            "ef5709028b29a563",
-            "ec2ed24ca443b2a4",
-            "e9d092f9b1a736f8",
-            "e2153dce229880ca",
-            "e640cc4c645a5c56",
-            "e43f15e8a20b7dea",
-            "e09efe0676fdcdc4",
-            "e85d685741adc111",
-            "e64ce430535e0fd4",
-            "e07acdb63303ef0f",
-            "ea8353ba2c41b593",
-            "eeacbc9dbbbd4ee4",
-            "ea64096f34a4b6d3"
-          ]
         },
         "m_bStartEnabled": {
           "type": "bool",
@@ -27604,12 +26878,6 @@
           "value": "ea72be025ec80c21"
         }
       }
-    },
-    "ef5709028b29a563": {
-      "blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique_tailor.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/actor/profession.template?/prof_mumbai_unique_tailor.entitytemplate].pc_entitytype",
-      "name": "prof_mumbai_unique_tailor",
-      "parent": "e49ad074ba3654a6"
     },
     "ef5a34862a570538": {
       "blueprint": "[assembly:/_pro/design/actor/acts/mr_guard.template?/act_mr_guard_stand_handscrossed.entitytemplate].pc_entityblueprint",
@@ -28408,48 +27676,6 @@
         "m_OutfitRepositoryID": {
           "type": "ZGuid",
           "value": "d814a076-f97e-41b2-9dd6-670aefed867c"
-        },
-        "m_aEnforcedOutfits": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "ebae42abe4a9d923",
-            "ecdc9cf4102a9f97",
-            "ece34e03fe6e76c9",
-            "ed710ac9da73c295",
-            "e67bddc6e0b3ac79",
-            "ea6407926a0a3b89",
-            "e75e02197b45715d",
-            "e9697174fe0eb2fe",
-            "e792995f60f25ed2",
-            "e9d8b31daae22474",
-            "ec111aeeb9edaaf2",
-            "e77d31dfe0d5daa3",
-            "ea4d7bb5371ff400",
-            "ed1b14d3d30bea81",
-            "ec3170798f882de9",
-            "e8f243d4a585f3d0",
-            "e97062541b38c3f2",
-            "e5a140aceb5ccf29",
-            "ebebdf764fa1c676",
-            "e00913a92761ff2c",
-            "e647c90ca369ba0f",
-            "ebb85ee70f999348",
-            "e8a03c62f3b29138",
-            "ecf32c2f96a91054",
-            "ef5709028b29a563",
-            "ec2ed24ca443b2a4",
-            "e9d092f9b1a736f8",
-            "e2153dce229880ca",
-            "e640cc4c645a5c56",
-            "e43f15e8a20b7dea",
-            "e09efe0676fdcdc4",
-            "e85d685741adc111",
-            "e64ce430535e0fd4",
-            "e07acdb63303ef0f",
-            "ea8353ba2c41b593",
-            "eeacbc9dbbbd4ee4",
-            "ea64096f34a4b6d3"
-          ]
         },
         "m_bStartEnabled": {
           "type": "bool",

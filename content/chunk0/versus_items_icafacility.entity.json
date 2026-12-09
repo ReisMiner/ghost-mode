@@ -1,5 +1,16 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "name": "GhostModeCreator unlocked doors v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"locked\":[{\"externalScene\":\"[assembly:/_pro/scenes/missions/thefacility/trainingset_hangar.brick].pc_entitytype\",\"ref\":\"c1d8daec9f11597d\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/thefacility/trainingset_hangar.brick].pc_entitytype\",\"ref\":\"ce359ee2a218c501\"}],\"rfid\":[]}"
+    },
+    {
+      "name": "GhostModeCreator no disguise enforcers v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"actors\":[{\"externalScene\":\"[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype\",\"ref\":\"2a2411f42b5ddf84\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype\",\"ref\":\"2df28cec0c14321e\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype\",\"ref\":\"4fc0dda9429c5b12\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype\",\"ref\":\"6bb7e6f2d25821a2\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype\",\"ref\":\"6f5328e341ea2297\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype\",\"ref\":\"8e551dd747ed14ab\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype\",\"ref\":\"9625acb40bb1dfb0\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype\",\"ref\":\"9dfbaa3f7bec3184\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype\",\"ref\":\"ab2759b08af9b282\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype\",\"ref\":\"b71ac5e174c810f1\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype\",\"ref\":\"b901e6682f3c90cb\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype\",\"ref\":\"d0934dc2272be4ca\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype\",\"ref\":\"d1c6cb3723846fff\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype\",\"ref\":\"d73b1bb9ef66cc03\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype\",\"ref\":\"ffea22d7137109bd\"}]}"
+    }
+  ],
   "entities": {
     "c006d1203a4ffdfe": {
       "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
@@ -7550,13 +7561,105 @@
       "parent": null
     }
   },
-  "externalScenes": [],
+  "externalScenes": [
+    "[assembly:/_pro/scenes/missions/thefacility/trainingset_hangar.brick].pc_entitytype",
+    "[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype"
+  ],
   "extraBlueprintDependencies": [],
   "extraFactoryDependencies": [],
   "overrideDeletes": [],
   "pinConnectionOverrideDeletes": [],
   "pinConnectionOverrides": [],
-  "propertyOverrides": [],
+  "propertyOverrides": [
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_hangar.brick].pc_entitytype",
+          "ref": "c1d8daec9f11597d"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/thefacility/trainingset_hangar.brick].pc_entitytype",
+          "ref": "ce359ee2a218c501"
+        }
+      ],
+      "properties": {
+        "m_bIsLocked": {
+          "type": "bool",
+          "value": false
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype",
+          "ref": "2a2411f42b5ddf84"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype",
+          "ref": "2df28cec0c14321e"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype",
+          "ref": "4fc0dda9429c5b12"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype",
+          "ref": "6bb7e6f2d25821a2"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype",
+          "ref": "6f5328e341ea2297"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype",
+          "ref": "8e551dd747ed14ab"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype",
+          "ref": "9625acb40bb1dfb0"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype",
+          "ref": "9dfbaa3f7bec3184"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype",
+          "ref": "ab2759b08af9b282"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype",
+          "ref": "b71ac5e174c810f1"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype",
+          "ref": "b901e6682f3c90cb"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype",
+          "ref": "d0934dc2272be4ca"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype",
+          "ref": "d1c6cb3723846fff"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype",
+          "ref": "d73b1bb9ef66cc03"
+        },
+        {
+          "externalScene": "[assembly:/_pro/scenes/missions/thefacility/npc_module_005.brick].pc_entitytype",
+          "ref": "ffea22d7137109bd"
+        }
+      ],
+      "properties": {
+        "m_aEnforcedOutfits": {
+          "type": "TArray<SEntityTemplateReference>",
+          "value": []
+        }
+      }
+    }
+  ],
   "quickEntityVersion": 3.1,
   "rootEntity": "fffffffffffffffe",
   "subType": "brick",
