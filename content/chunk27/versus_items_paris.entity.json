@@ -9,6 +9,11 @@
       "name": "GhostModeCreator no disguise enforcers v1",
       "parent": "fffffffffffffffe",
       "text": "{\"actors\":[{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"015e001d5205a362\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"056bea294522b406\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"05fdef9263e04937\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"082a296d2e7f520a\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"09d0110534b996c7\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"0f1ecd382080f0cf\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"1c27ffb4dd6cb60a\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"269cf3d11c51ef78\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"28aab529a006ecb1\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"2a8755f5b9b6ebb1\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"2d00bbf8f69748f3\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"37395e70e162141e\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"441772010cf2f25c\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"45d06588e28ebfa4\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"46336a8d4a2bfa33\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"4a274a9bcf80cefa\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"4d60ddc0c4a75244\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"4fd5f922e24f1997\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"57378536d391dded\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"5c7bc3211ec38fbe\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"5ebf0f16c0acac49\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"5f89c5928619c38e\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"603247a266b20ddd\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"6152c599cfb6833f\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"6429ff33a94a8551\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"69c078e319077681\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"6ac47012891a38d3\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"7162c8cbe0cac102\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"78ebe5b3f80c72cc\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"842da7c7d9386652\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"8739af4b219c167a\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"899e2ec25642f517\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"8f7dccc39c291daa\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"8f8582439ebb77af\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"96995d949824e616\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"96d1f14663b8cd52\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"9c6eaa3312e25d3c\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"9faaf13eb1d293b1\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"a4329708b1f561ee\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"a5f95696c0a909dd\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"acb5277c633c6595\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"acbf96896c7773e8\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"affd1a7cada84c45\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"b1ee5984d5a7c2d1\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"b5382b9772cc09c7\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"b5a0224084f12e91\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"b8c64cefcedb2b5a\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"b92c2d0b96b774e5\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"c2fc382540da9871\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"c7d0fa8b5453d90a\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"d60e89d5c3d7adb7\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"d71681c3848467d6\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"d9491bbc71a5947b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"dd6b5c5155f2d3e7\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"df7e4760a4086e49\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"f185d69900791725\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"f437ddca1240935a\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"f6c8f3c68170e9d4\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"fa55b75720a380ec\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"fb906a0171525bb9\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"fcd63ca8c1db7e5f\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\",\"ref\":\"fd0fec9f7cd7047a\"}]}"
+    },
+    {
+      "name": "GhostModeCreator outfit manipulator v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"count\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"dc6d8d51c8a97f44\"}],\"slot0\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"6eb7fde945c3904e\"}],\"slot1\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"7ba49bd5d1fee9b8\"}],\"slot10\":[],\"slot11\":[],\"slot12\":[],\"slot13\":[],\"slot14\":[],\"slot15\":[],\"slot16\":[],\"slot17\":[],\"slot18\":[],\"slot19\":[],\"slot2\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"1d5c09a150aee271\"}],\"slot20\":[],\"slot21\":[],\"slot22\":[],\"slot23\":[],\"slot24\":[],\"slot25\":[],\"slot26\":[],\"slot27\":[],\"slot28\":[],\"slot29\":[],\"slot3\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"cc51f9896e3da920\"}],\"slot4\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"d646d37d1f4187ea\"}],\"slot5\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"c313f12e719cd3dc\"}],\"slot6\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"f81b8ddbcf353430\"}],\"slot7\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"c7efc639bb8b3a85\"}],\"slot8\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"e6629e61ea32a1fd\"}],\"slot9\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"cab260f0d81e9865\"}]}"
     }
   ],
   "entities": {
@@ -16255,7 +16260,8 @@
   },
   "externalScenes": [
     "[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype",
-    "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype"
+    "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+    "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype"
   ],
   "extraBlueprintDependencies": [],
   "extraFactoryDependencies": [],
@@ -16584,6 +16590,160 @@
         "m_aEnforcedOutfits": {
           "type": "TArray<SEntityTemplateReference>",
           "value": []
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "6eb7fde945c3904e"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "26ae3261-2a1d-49b2-8cab-d626d0887836"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "7ba49bd5d1fee9b8"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "2018db77-aa8a-4bf9-9afb-56bdaa161156"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "1d5c09a150aee271"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "b5664bed-462a-417c-bc07-6d9d3f666e2d"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "cc51f9896e3da920"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "96e32a7a-129a-4dd6-9b5b-3000a58f2a0f"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "d646d37d1f4187ea"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "69aac6db-461e-43af-89bc-2c27e50d430f"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "c313f12e719cd3dc"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "992cc7b6-4ccf-4ae8-a467-e9b2aabaeeb5"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "f81b8ddbcf353430"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "d2c76544-3a12-43a8-abc3-c7ce51830c1e"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "c7efc639bb8b3a85"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "642c20f9-bf41-41b4-b0bb-2491b5be938a"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "e6629e61ea32a1fd"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "a8ecd823-6e08-4cfe-a04d-816d387fcf0c"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "cab260f0d81e9865"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "1fdc259e-b96a-47f2-bbd8-e86e78d6df70"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "dc6d8d51c8a97f44"
+        }
+      ],
+      "properties": {
+        "m_nValue": {
+          "type": "int32",
+          "value": 10
         }
       }
     }

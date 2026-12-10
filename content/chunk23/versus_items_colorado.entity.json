@@ -9,6 +9,11 @@
       "name": "GhostModeCreator no disguise enforcers v1",
       "parent": "fffffffffffffffe",
       "text": "{\"actors\":[{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"09ea7839d616cfc3\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"121ae6a677eca619\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"143b7cf8ec4d803d\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"21de0ddacc51224e\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"2917f7e839e04150\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"2bc16b2f224736e6\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"2ee4d7c681d12baa\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"30ddfdf239d1da19\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"316ec888c004cf31\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"3dd434918bc836a3\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"3eb165e596188f2a\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"47a4883fd971788e\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"6ea7c47caf2b507d\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"80a47192a03a3890\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"82f2151fc7070653\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"83482163b29d2b3f\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"835a96dd2fb87d63\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"8e180edfdca7287f\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"95207dd79cea13aa\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"a403b946a9d7e4c4\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"aa659984a6fba2ba\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"b1c9807782eff6a4\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"bda3181cfb687901\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"e03101428373a52e\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"eb8393e299040675\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"fad5e6a4ee0799f6\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype\",\"ref\":\"fdc1bc6342d2def4\"}]}"
+    },
+    {
+      "name": "GhostModeCreator outfit manipulator v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"count\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"dc6d8d51c8a97f44\"}],\"slot0\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"6eb7fde945c3904e\"}],\"slot1\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"7ba49bd5d1fee9b8\"}],\"slot10\":[],\"slot11\":[],\"slot12\":[],\"slot13\":[],\"slot14\":[],\"slot15\":[],\"slot16\":[],\"slot17\":[],\"slot18\":[],\"slot19\":[],\"slot2\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"1d5c09a150aee271\"}],\"slot20\":[],\"slot21\":[],\"slot22\":[],\"slot23\":[],\"slot24\":[],\"slot25\":[],\"slot26\":[],\"slot27\":[],\"slot28\":[],\"slot29\":[],\"slot3\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"cc51f9896e3da920\"}],\"slot4\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"d646d37d1f4187ea\"}],\"slot5\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"c313f12e719cd3dc\"}],\"slot6\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"f81b8ddbcf353430\"}],\"slot7\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"c7efc639bb8b3a85\"}],\"slot8\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"e6629e61ea32a1fd\"}],\"slot9\":[]}"
     }
   ],
   "entities": {
@@ -8544,7 +8549,8 @@
   },
   "externalScenes": [
     "[assembly:/_pro/scenes/missions/colorado_2/location.brick].pc_entitytype",
-    "[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype"
+    "[assembly:/_pro/scenes/missions/colorado_2/npc_mission_bull.brick].pc_entitytype",
+    "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype"
   ],
   "extraBlueprintDependencies": [],
   "extraFactoryDependencies": [],
@@ -8729,6 +8735,146 @@
         "m_aEnforcedOutfits": {
           "type": "TArray<SEntityTemplateReference>",
           "value": []
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "6eb7fde945c3904e"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "dac13714-a012-47cf-b76a-150cfc4cece5"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "7ba49bd5d1fee9b8"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "143c62fc-4bf6-474a-9542-1e81bf93a044"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "1d5c09a150aee271"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "3dd1467a-72d2-4590-93d8-10807c9f1645"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "cc51f9896e3da920"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "d878b5ee-90cd-4222-8503-1e9ae193d556"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "d646d37d1f4187ea"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "ed1a4bf9-0641-4e70-9af1-d6e68cbb84d6"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "c313f12e719cd3dc"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "59c4f7db-f065-4fac-bc6c-5c7ac3758eed"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "f81b8ddbcf353430"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "aab7f28d-84d9-47d1-be52-d142f5970086"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "c7efc639bb8b3a85"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "338021a8-0c61-4732-a991-559e25e49efe"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "e6629e61ea32a1fd"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "fd5d2b9d-dcef-4596-a98a-5266a148c40c"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "dc6d8d51c8a97f44"
+        }
+      ],
+      "properties": {
+        "m_nValue": {
+          "type": "int32",
+          "value": 9
         }
       }
     }

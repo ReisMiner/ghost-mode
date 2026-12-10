@@ -9,6 +9,11 @@
       "name": "GhostModeCreator no disguise enforcers v1",
       "parent": "fffffffffffffffe",
       "text": "{\"actors\":[{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"04fee80456be1988\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"105b5b884721c5d1\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"145a722759b94c6b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"239d82693e24ae21\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"23e2f9ed408bf5fe\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"2883fb089a1dcbc7\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"2c7799fa5e722ca9\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"2fb46aaa8794af75\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"3a05d5366c5ab82d\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"5e81a9fe71807bf7\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"5eb34d5e7e4deb9f\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"6978215a7a0e93f5\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"69b724b1402c74bb\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"86e7a965c9b2e856\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"8e2308727f4d0731\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"9a2afff6c42737a6\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"b010ea7431dacd10\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"b0e19b2ed7ec3df0\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"b3570ee9309238ba\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"c071d46c75ba13f3\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"c2b7d67578523fe6\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"c30a05ee47f9bee9\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"d45e8d2d89f5cdec\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype\",\"ref\":\"e8c78be00d084052\"}]}"
+    },
+    {
+      "name": "GhostModeCreator outfit manipulator v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"count\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"dc6d8d51c8a97f44\"}],\"slot0\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"6eb7fde945c3904e\"}],\"slot1\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"7ba49bd5d1fee9b8\"}],\"slot10\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"619248b128e6e656\"}],\"slot11\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"aa7ef5d163c892fa\"}],\"slot12\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"a651f2b744b6196f\"}],\"slot13\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"b7af819b26f5513e\"}],\"slot14\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"91f3f13ef77f6336\"}],\"slot15\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"e0b2831b3e5508d1\"}],\"slot16\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"481cc8862d90d1fd\"}],\"slot17\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"85d7a1499a4a72f5\"}],\"slot18\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"3e8ce865ff5c76c8\"}],\"slot19\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"7155963a37b90480\"}],\"slot2\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"1d5c09a150aee271\"}],\"slot20\":[],\"slot21\":[],\"slot22\":[],\"slot23\":[],\"slot24\":[],\"slot25\":[],\"slot26\":[],\"slot27\":[],\"slot28\":[],\"slot29\":[],\"slot3\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"cc51f9896e3da920\"}],\"slot4\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"d646d37d1f4187ea\"}],\"slot5\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"c313f12e719cd3dc\"}],\"slot6\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"f81b8ddbcf353430\"}],\"slot7\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"c7efc639bb8b3a85\"}],\"slot8\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"e6629e61ea32a1fd\"}],\"slot9\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"cab260f0d81e9865\"}]}"
     }
   ],
   "entities": {
@@ -5386,7 +5391,8 @@
     }
   },
   "externalScenes": [
-    "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype"
+    "[assembly:/_pro/scenes/missions/skunk/scenario_skunk.brick].pc_entitytype",
+    "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype"
   ],
   "extraBlueprintDependencies": [],
   "extraFactoryDependencies": [],
@@ -5715,6 +5721,300 @@
         "m_aEnforcedOutfits": {
           "type": "TArray<SEntityTemplateReference>",
           "value": []
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "6eb7fde945c3904e"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "4912d30a-80cb-41d8-8137-7b4727e76e4e"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "7ba49bd5d1fee9b8"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "89f20c16-4e13-4f89-a85b-44dd17698bc7"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "1d5c09a150aee271"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "699ce756-8eef-4a6e-bc65-264d0e763fde"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "cc51f9896e3da920"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "e4c5735c-ea33-4d11-a72b-584902370cf3"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "d646d37d1f4187ea"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "b210be64-ea03-4983-aa0f-8d18882a23c7"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "c313f12e719cd3dc"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "5d19c9f8-7df2-4113-b81d-b32d5e231717"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "f81b8ddbcf353430"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "078a5c70-737c-48b7-a190-b356438419b4"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "c7efc639bb8b3a85"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "7edfb519-9d60-4cd9-b4f4-74dd64d622b9"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "e6629e61ea32a1fd"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "78fc9e38-cade-42c3-958c-c7d8edf43713"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "cab260f0d81e9865"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "b1739270-f9fc-4a24-a3e7-beb2deb235f2"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "619248b128e6e656"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "44f30ddb-cad9-402b-a307-6076fae3aa74"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "aa7ef5d163c892fa"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "d47223f2-3fe4-46d1-a99a-09e0eb57aa7b"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "a651f2b744b6196f"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "4b416b2a-ac08-4379-8c53-46e46d8bcbf8"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "b7af819b26f5513e"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "874efc03-afda-48f9-b073-b2db0e93bc3f"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "91f3f13ef77f6336"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "13cbccd1-8a96-435b-84e8-107c0a29349d"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "e0b2831b3e5508d1"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "98a9d41b-3a39-4fe3-ab6a-31d8b574f2ff"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "481cc8862d90d1fd"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "aee5458a-51b7-4ee2-996a-b71b3e149354"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "85d7a1499a4a72f5"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "64e48347-cac5-434b-b25c-711ff78c46fd"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "3e8ce865ff5c76c8"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6d1a3100-5dc0-4a8a-b9fc-341c864e3841"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "7155963a37b90480"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "e75d76b7-25ec-4500-9585-0ce34cec1e1f"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "dc6d8d51c8a97f44"
+        }
+      ],
+      "properties": {
+        "m_nValue": {
+          "type": "int32",
+          "value": 20
         }
       }
     }

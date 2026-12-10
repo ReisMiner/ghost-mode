@@ -9,6 +9,11 @@
       "name": "GhostModeCreator no disguise enforcers v1",
       "parent": "fffffffffffffffe",
       "text": "{\"actors\":[{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_ambient_bakery_day.brick].pc_entitytype\",\"ref\":\"04c80b0204516344\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_ambient_bakery_day.brick].pc_entitytype\",\"ref\":\"4c84df73564ec845\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_ambient_bakery_day.brick].pc_entitytype\",\"ref\":\"df7328d121270091\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_ambient_bakery_day.brick].pc_entitytype\",\"ref\":\"e82030951ee3ddb7\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_ambient_beachsquare_day.brick].pc_entitytype\",\"ref\":\"4b1f18f591932403\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_ambient_beachsquare_day.brick].pc_entitytype\",\"ref\":\"551e8f442f49f9a9\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_ambient_beachsquare_day.brick].pc_entitytype\",\"ref\":\"9a85bae66068f686\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_ambient_beachsquare_day.brick].pc_entitytype\",\"ref\":\"c870d9374661e712\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_ambient_graveyard_day.brick].pc_entitytype\",\"ref\":\"91fb623e1c2121bf\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_ambient_graveyard_day.brick].pc_entitytype\",\"ref\":\"d4d087d6e50955c3\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_ambient_graveyard_day.brick].pc_entitytype\",\"ref\":\"f07c75007bd37e00\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_ambient_morgue_day.brick].pc_entitytype\",\"ref\":\"8fd05f60af8a7557\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_ambient_pier_day.brick].pc_entitytype\",\"ref\":\"00c4238edcec397f\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_ambient_pier_day.brick].pc_entitytype\",\"ref\":\"03b54fec42ebcc3f\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_ambient_smallshops_day.brick].pc_entitytype\",\"ref\":\"4f1f32fba12ae421\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_ambient_smallshops_day.brick].pc_entitytype\",\"ref\":\"987b0cdfc72234be\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_ambient_townhall_day.brick].pc_entitytype\",\"ref\":\"2fb21bc1d4efdcad\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_ambient_townhall_day.brick].pc_entitytype\",\"ref\":\"376149e1c0b42105\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"039122418c5b2367\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"0e6a6d9186f304f0\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"10ad0efffb28a535\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"135d366b874a8d35\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"14c8ece62cbde8da\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"182e5040777c0b3c\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"1877517cf20326b6\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"1bbd661e34f3ab5c\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"1cfe5591324fabbe\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"1f301a8f7fb27e0f\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"24edddd259754d94\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"2b7fbadaf8f3fe48\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"36b54e975644449b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"3c29b7d3daf6148e\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"3d52fdb907f70990\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"3db9da4984f92234\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"3f136a02e0693cee\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"44a8e2a59d64d3fc\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"4559fa27ef0a3ad5\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"462c829bc80291a5\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"464e373a3010d0fc\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"46b79fa2ebd3062b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"4bb425661a8a4fa3\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"4c4c5e5bf1c27a18\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"4d7b7fd921a2f0e8\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"5173e7a911b59690\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"53ab73c7dba92739\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"5aaa0e99c74c040f\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"5ad063bcf0dd159d\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"5ce406d29bab53f1\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"5e4eac485a015b8c\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"66f04f571b862d54\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"739bd8ed30a15988\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"763d2b744e4e0476\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"770974679de523c8\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"8100046b7b83fae9\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"82c8d261475ba947\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"841123f19cf509c3\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"85ba39d3b9e70088\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"8941d9e12d20c1ad\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"897357c81fbd7e03\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"8f49f25959da0ff1\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"9057d921d46338f8\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"9218bce893e8ca67\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"9247f096e9202721\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"92de1efbb6a014be\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"983f2b4c7e6d73e0\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"993f7b81f599ef57\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"9c37c11ebf0571b1\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"9d524c8fa0ab6c14\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"9ff70f44dba3f1b7\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"a086ed75d14d0586\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"a6cf516332175c83\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"ab708c685a5f1bce\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"b026dc31c468b0af\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"b256bf36770c18d8\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"b389a56a40abdc0c\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"b562f2c87fc80af3\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"b6a2437c3f19e29d\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"b6cec033b4f34179\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"bff841c804896b76\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"c6eea3bb71b8bd43\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"c97485f5e8d9e7b4\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"c9ded05a67ebe70b\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"cd27434afe269ebd\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"d07e8ce757a83b57\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"d4803b8cedc475e4\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"d896e806e3d3168c\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"da6f15e1594ecef9\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"da7c68831bf09a67\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"dc62a88bdd136bd7\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"dcfbecec6315f968\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"dde0f722a2eb6c8d\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"dedf3f15e4f3be5e\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"df2b73831ceb4448\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"e03979ab2a7bc928\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"e12add01f35dac6c\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"e6c8141ad62e62c8\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"ed7e2d7242db1ee5\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"ef5e4378565955a2\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"f53f85087e3b2e07\"},{\"externalScene\":\"[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype\",\"ref\":\"fdbeb3c5d1842583\"}]}"
+    },
+    {
+      "name": "GhostModeCreator outfit manipulator v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"count\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"dc6d8d51c8a97f44\"}],\"slot0\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"6eb7fde945c3904e\"}],\"slot1\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"7ba49bd5d1fee9b8\"}],\"slot10\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"619248b128e6e656\"}],\"slot11\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"aa7ef5d163c892fa\"}],\"slot12\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"a651f2b744b6196f\"}],\"slot13\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"b7af819b26f5513e\"}],\"slot14\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"91f3f13ef77f6336\"}],\"slot15\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"e0b2831b3e5508d1\"}],\"slot16\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"481cc8862d90d1fd\"}],\"slot17\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"85d7a1499a4a72f5\"}],\"slot18\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"3e8ce865ff5c76c8\"}],\"slot19\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"7155963a37b90480\"}],\"slot2\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"1d5c09a150aee271\"}],\"slot20\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"f1a152dd5c09af28\"}],\"slot21\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"e2f53a5be655b8ca\"}],\"slot22\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"eee159cdbe0d993c\"}],\"slot23\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"6cb2ed6892349b04\"}],\"slot24\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"a2ce702aa0cdd431\"}],\"slot25\":[],\"slot26\":[],\"slot27\":[],\"slot28\":[],\"slot29\":[],\"slot3\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"cc51f9896e3da920\"}],\"slot4\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"d646d37d1f4187ea\"}],\"slot5\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"c313f12e719cd3dc\"}],\"slot6\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"f81b8ddbcf353430\"}],\"slot7\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"c7efc639bb8b3a85\"}],\"slot8\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"e6629e61ea32a1fd\"}],\"slot9\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"cab260f0d81e9865\"}]}"
     }
   ],
   "entities": {
@@ -13276,7 +13281,8 @@
     "[assembly:/_pro/scenes/missions/coastaltown/npc_ambient_pier_day.brick].pc_entitytype",
     "[assembly:/_pro/scenes/missions/coastaltown/npc_ambient_smallshops_day.brick].pc_entitytype",
     "[assembly:/_pro/scenes/missions/coastaltown/npc_ambient_townhall_day.brick].pc_entitytype",
-    "[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype"
+    "[assembly:/_pro/scenes/missions/coastaltown/npc_mission_octopus.brick].pc_entitytype",
+    "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype"
   ],
   "extraBlueprintDependencies": [],
   "extraFactoryDependencies": [],
@@ -13745,6 +13751,370 @@
         "m_aEnforcedOutfits": {
           "type": "TArray<SEntityTemplateReference>",
           "value": []
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "6eb7fde945c3904e"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "0d35cd13-e2ca-4375-9a67-763d1b776b48"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "7ba49bd5d1fee9b8"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "d788ff58-8a7a-4a85-acdd-c0e5693525f0"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "1d5c09a150aee271"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "37352a6b-eb58-4458-a5d6-522dd0508baa"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "cc51f9896e3da920"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "063fa6ef-9d58-4c3e-a4fd-70ce51a2f862"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "d646d37d1f4187ea"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "bf9629e0-f25c-4e71-9561-4a99a93a43e8"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "c313f12e719cd3dc"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "5440b347-026f-402c-9cd4-3b4e142804ce"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "f81b8ddbcf353430"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "98888ced-60f9-4f83-a93b-bf0ef2963341"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "c7efc639bb8b3a85"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "430e8743-df1a-4e88-955f-793bff2e3a6a"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "e6629e61ea32a1fd"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "10601c6b-1f65-44ed-92a1-bf843f023d3f"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "cab260f0d81e9865"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "4c6816d8-4ae7-4161-a971-970055e64b34"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "619248b128e6e656"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "a6c81663-684d-4506-abc0-65b35c4d8b63"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "aa7ef5d163c892fa"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "5edcef70-c4bb-4856-9124-de3d39fa814a"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "a651f2b744b6196f"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "fd56a934-f402-4b52-bdca-8bbc737400ff"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "b7af819b26f5513e"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "81eed11b-eaa3-4fd3-97ba-e1e89dcca57e"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "91f3f13ef77f6336"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "2894c92d-b780-412f-a48f-5c5ddf0dafc8"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "e0b2831b3e5508d1"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "91b37d1f-21ba-42b5-81fa-f4b6ce2ba691"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "481cc8862d90d1fd"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "92c30801-1782-44c5-88a0-d2020d6d4ff5"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "85d7a1499a4a72f5"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "02a9f8e4-3ed1-4c29-9f73-88e0cf2d7b5e"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "3e8ce865ff5c76c8"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "fbf69e85-da3c-423b-bef9-da1b64f35f6b"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "7155963a37b90480"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "691311a2-c215-4250-a318-fb25fd08e265"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "f1a152dd5c09af28"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "b58672d6-c235-4c08-a856-ef7caee777dd"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "e2f53a5be655b8ca"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "61b8f96e-4986-4f0a-ab95-dcdc69f51580"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "eee159cdbe0d993c"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "40bc08b2-1d39-4321-ab14-76f300e4ea3a"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "6cb2ed6892349b04"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "2bbc0c72-fc99-465d-9dec-c276f68ab982"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "a2ce702aa0cdd431"
+        }
+      ],
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "844680e8-ae40-4fec-92b7-69c7619feb82"
+        }
+      }
+    },
+    {
+      "entities": [
+        {
+          "externalScene": "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+          "ref": "dc6d8d51c8a97f44"
+        }
+      ],
+      "properties": {
+        "m_nValue": {
+          "type": "int32",
+          "value": 25
         }
       }
     }
