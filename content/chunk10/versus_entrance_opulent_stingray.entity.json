@@ -301,7 +301,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -445,7 +445,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         },
         "m_startTime": {
@@ -491,7 +491,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         },
         "m_startTime": {
@@ -533,7 +533,7 @@
           "type": "SEntityTemplateReference",
           "value": {
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -718,7 +718,7 @@
           "type": "SEntityTemplateReference",
           "value": {
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -1338,7 +1338,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         },
         "m_startTime": {
@@ -2227,7 +2227,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         },
         "m_startTime": {
@@ -2287,7 +2287,7 @@
           "type": "SEntityTemplateReference",
           "value": {
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -2680,7 +2680,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         },
         "m_startTime": {
@@ -2903,7 +2903,7 @@
           "type": "SEntityTemplateReference",
           "value": {
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -2972,7 +2972,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         },
         "m_startTime": {
@@ -3096,7 +3096,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         },
         "m_startTime": {
@@ -3325,7 +3325,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         },
         "m_startTime": {
@@ -3756,7 +3756,7 @@
           "type": "SEntityTemplateReference",
           "value": {
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -3825,7 +3825,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -3848,7 +3848,7 @@
           "type": "SEntityTemplateReference",
           "value": {
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -4177,7 +4177,7 @@
           "type": "SEntityTemplateReference",
           "value": {
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -4351,7 +4351,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -4407,7 +4407,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         },
         "m_startTime": {
@@ -4550,7 +4550,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -4623,7 +4623,7 @@
           "type": "SEntityTemplateReference",
           "value": {
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -4646,7 +4646,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -5079,7 +5079,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         },
         "m_startTime": {
@@ -6708,7 +6708,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -6736,7 +6736,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         },
         "m_startTime": {
@@ -7505,7 +7505,7 @@
           "type": "SEntityTemplateReference",
           "value": {
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -7672,7 +7672,7 @@
           "type": "SEntityTemplateReference",
           "value": {
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -7695,7 +7695,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -8087,7 +8087,7 @@
           "type": "SEntityTemplateReference",
           "value": {
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -8116,7 +8116,7 @@
           "type": "SEntityTemplateReference",
           "value": {
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -8151,7 +8151,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -9251,7 +9251,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -9337,7 +9337,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -9359,7 +9359,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         },
         "m_startTime": {
@@ -9592,7 +9592,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         },
         "m_startTime": {
@@ -10085,7 +10085,7 @@
           "type": "SEntityTemplateReference",
           "value": {
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -10359,7 +10359,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -11102,7 +11102,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         },
         "m_startTime": {
@@ -11189,7 +11189,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         },
         "m_startTime": {
@@ -11896,7 +11896,7 @@
           "type": "SEntityTemplateReference",
           "value": {
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -12104,7 +12104,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         },
         "m_startTime": {
@@ -12627,7 +12627,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -12681,7 +12681,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -13840,7 +13840,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         },
         "m_startTime": {
@@ -13869,7 +13869,7 @@
           "type": "SEntityTemplateReference",
           "value": {
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -14121,7 +14121,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -14318,7 +14318,7 @@
           "type": "SEntityTemplateReference",
           "value": {
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -14863,7 +14863,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         },
         "m_startTime": {
@@ -15001,7 +15001,7 @@
           "type": "SEntityTemplateReference",
           "value": {
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -15098,7 +15098,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         },
         "m_startTime": {
@@ -16055,7 +16055,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -17149,7 +17149,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -17525,7 +17525,7 @@
           "type": "SEntityTemplateReference",
           "value": {
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -17817,7 +17817,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -18016,7 +18016,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         },
         "m_startTime": {
@@ -18303,7 +18303,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         },
         "m_startTime": {
@@ -18927,7 +18927,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         },
         "m_startTime": {
@@ -19174,7 +19174,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -19197,7 +19197,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -19226,7 +19226,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -19346,7 +19346,7 @@
           "type": "SEntityTemplateReference",
           "value": {
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -19594,7 +19594,7 @@
           "type": "SEntityTemplateReference",
           "value": {
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -20612,7 +20612,7 @@
           "type": "SEntityTemplateReference",
           "value": {
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -20635,7 +20635,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -21009,7 +21009,7 @@
           "type": "SEntityTemplateReference",
           "value": {
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -21961,7 +21961,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         },
         "m_startTime": {
@@ -22221,7 +22221,7 @@
           "type": "SEntityTemplateReference",
           "value": {
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -22753,7 +22753,7 @@
           "type": "SEntityTemplateReference",
           "value": {
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -23128,7 +23128,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -23217,7 +23217,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         },
         "m_startTime": {
@@ -23454,7 +23454,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -23718,7 +23718,7 @@
           "value": {
             "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "3bbdb6207e817a24"
+            "ref": "11b420629d3ee72e"
           }
         }
       }
